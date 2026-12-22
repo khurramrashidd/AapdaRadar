@@ -1,0 +1,17 @@
+line-length = 150
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731", "B008"]
+
+[lint.per-file-ignores]
+# Page text is written in English, Hindi and Urdu side by side; long lines keep each sentence whole.
+"views/*.py" = ["E501"]
+"aapdaradar/i18n.py" = ["E501"]
+"aapdaradar/ai.py" = ["E501"]
+"aapdaradar/placeview.py" = ["E501"]
+"aapdaradar/seismo.py" = ["E501"]
+"aapdaradar/llm.py" = ["E501"]
+"aapdaradar/branding.py" = ["E501"]
+"tests/*.py" = ["E501"]

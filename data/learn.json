@@ -1,0 +1,1456 @@
+{
+ "kinds": {
+  "earthquake": {
+   "en": "Earthquake",
+   "hi": "भूकंप",
+   "ur": "زلزلہ"
+  },
+  "cyclone": {
+   "en": "Cyclone",
+   "hi": "चक्रवात",
+   "ur": "سمندری طوفان"
+  },
+  "flood": {
+   "en": "Flood",
+   "hi": "बाढ़",
+   "ur": "سیلاب"
+  },
+  "volcano": {
+   "en": "Volcano",
+   "hi": "ज्वालामुखी",
+   "ur": "آتش فشاں"
+  },
+  "drought": {
+   "en": "Drought",
+   "hi": "सूखा",
+   "ur": "خشک سالی"
+  },
+  "wildfire": {
+   "en": "Forest fire",
+   "hi": "जंगल की आग",
+   "ur": "جنگل کی آگ"
+  },
+  "storm": {
+   "en": "Severe storm",
+   "hi": "भीषण तूफ़ान",
+   "ur": "شدید طوفان"
+  },
+  "landslide": {
+   "en": "Landslide",
+   "hi": "भूस्खलन",
+   "ur": "لینڈ سلائیڈ"
+  },
+  "heat": {
+   "en": "Heat",
+   "hi": "गर्मी / लू",
+   "ur": "گرمی / لو"
+  },
+  "cold": {
+   "en": "Cold wave",
+   "hi": "शीतलहर",
+   "ur": "سرد لہر"
+  },
+  "fog": {
+   "en": "Fog",
+   "hi": "कोहरा",
+   "ur": "دھند"
+  },
+  "thunderstorm": {
+   "en": "Thunderstorm",
+   "hi": "आँधी-तूफ़ान",
+   "ur": "آندھی طوفان"
+  },
+  "rain": {
+   "en": "Heavy rain",
+   "hi": "भारी बारिश",
+   "ur": "تیز بارش"
+  },
+  "tsunami": {
+   "en": "Tsunami",
+   "hi": "सुनामी",
+   "ur": "سونامی"
+  },
+  "avalanche": {
+   "en": "Avalanche",
+   "hi": "हिमस्खलन",
+   "ur": "برفانی تودہ"
+  },
+  "wind": {
+   "en": "Strong wind",
+   "hi": "तेज़ हवा",
+   "ur": "تیز ہوا"
+  },
+  "dust": {
+   "en": "Dust and haze",
+   "hi": "धूल और धुंध",
+   "ur": "گرد اور دھند"
+  },
+  "snow": {
+   "en": "Snow",
+   "hi": "बर्फ़",
+   "ur": "برف"
+  },
+  "ice": {
+   "en": "Sea and lake ice",
+   "hi": "समुद्री और झील की बर्फ़",
+   "ur": "سمندری اور جھیل کی برف"
+  },
+  "water": {
+   "en": "Water colour",
+   "hi": "पानी का रंग",
+   "ur": "پانی کا رنگ"
+  },
+  "manmade": {
+   "en": "Man-made",
+   "hi": "मानव-जनित",
+   "ur": "انسانی"
+  },
+  "air": {
+   "en": "Bad air",
+   "hi": "ख़राब हवा",
+   "ur": "خراب ہوا"
+  },
+  "river": {
+   "en": "River flood",
+   "hi": "नदी में बाढ़",
+   "ur": "دریا میں سیلاب"
+  },
+  "other": {
+   "en": "Other",
+   "hi": "अन्य",
+   "ur": "دیگر"
+  }
+ },
+ "past": [
+  {
+   "year": 1897,
+   "date": "1897-06-12",
+   "kind": "earthquake",
+   "name": {
+    "en": "Great Assam earthquake",
+    "hi": "असम का महाभूकंप",
+    "ur": "آسام کا عظیم زلزلہ"
+   },
+   "place": "Shillong plateau",
+   "state": "Meghalaya",
+   "lat": 25.8,
+   "lon": 90.3,
+   "strength": "about M 8.1",
+   "deaths": {
+    "en": "about 1,500",
+    "hi": "लगभग 1,500",
+    "ur": "تقریباً 1,500"
+   },
+   "lesson": {
+    "en": "One of the largest quakes ever recorded; stone buildings across the region collapsed.",
+    "hi": "अब तक दर्ज सबसे बड़े भूकंपों में से एक; पूरे क्षेत्र में पत्थर की इमारतें गिर गईं।",
+    "ur": "اب تک درج سب سے بڑے زلزلوں میں سے ایک؛ پورے علاقے میں پتھر کی عمارتیں گر گئیں۔"
+   }
+  },
+  {
+   "year": 1905,
+   "date": "1905-04-04",
+   "kind": "earthquake",
+   "name": {
+    "en": "Kangra earthquake",
+    "hi": "काँगड़ा भूकंप",
+    "ur": "کانگڑا زلزلہ"
+   },
+   "place": "Kangra",
+   "state": "Himachal Pradesh",
+   "lat": 32.0,
+   "lon": 76.3,
+   "strength": "about M 7.8",
+   "deaths": {
+    "en": "about 20,000",
+    "hi": "लगभग 20,000",
+    "ur": "تقریباً 20,000"
+   },
+   "lesson": {
+    "en": "Heavy stone and mud houses killed most people; light, tied construction saves lives in the hills.",
+    "hi": "भारी पत्थर और मिट्टी के घरों से सबसे ज़्यादा मौतें; पहाड़ों में हल्का, बँधा निर्माण जान बचाता है।",
+    "ur": "بھاری پتھر اور مٹی کے گھروں سے سب سے زیادہ اموات؛ پہاڑوں میں ہلکی، بندھی تعمیر جان بچاتی ہے۔"
+   }
+  },
+  {
+   "year": 1934,
+   "date": "1934-01-15",
+   "kind": "earthquake",
+   "name": {
+    "en": "Bihar-Nepal earthquake",
+    "hi": "बिहार-नेपाल भूकंप",
+    "ur": "بہار نیپال زلزلہ"
+   },
+   "place": "North Bihar and Nepal",
+   "state": "Bihar",
+   "lat": 26.9,
+   "lon": 86.6,
+   "strength": "about M 8.0",
+   "deaths": {
+    "en": "more than 10,000",
+    "hi": "10,000 से ज़्यादा",
+    "ur": "10,000 سے زیادہ"
+   },
+   "lesson": {
+    "en": "Soft, wet ground turned to liquid (liquefaction) and swallowed buildings; soil matters as much as distance.",
+    "hi": "नरम, गीली ज़मीन तरल जैसी हो गई और इमारतें धँस गईं; मिट्टी उतनी ही मायने रखती है जितनी दूरी।",
+    "ur": "نرم، گیلی زمین مائع جیسی ہو گئی اور عمارتیں دھنس گئیں؛ مٹی اتنی ہی اہم ہے جتنا فاصلہ۔"
+   }
+  },
+  {
+   "year": 1950,
+   "date": "1950-08-15",
+   "kind": "earthquake",
+   "name": {
+    "en": "Assam-Tibet earthquake",
+    "hi": "असम-तिब्बत भूकंप",
+    "ur": "آسام تبت زلزلہ"
+   },
+   "place": "Arunachal Pradesh and Tibet",
+   "state": "Arunachal Pradesh",
+   "lat": 28.5,
+   "lon": 96.5,
+   "strength": "M 8.6",
+   "deaths": {
+    "en": "about 1,500 in India",
+    "hi": "भारत में लगभग 1,500",
+    "ur": "ہندوستان میں تقریباً 1,500"
+   },
+   "lesson": {
+    "en": "The strongest quake on land ever recorded; landslides dammed rivers that later burst into floods.",
+    "hi": "ज़मीन पर दर्ज सबसे तेज़ भूकंप; भूस्खलन ने नदियाँ रोक दीं जो बाद में बाढ़ बनकर टूटीं।",
+    "ur": "زمین پر درج سب سے طاقتور زلزلہ؛ لینڈ سلائیڈ نے دریا روک دیے جو بعد میں سیلاب بن کر ٹوٹے۔"
+   }
+  },
+  {
+   "year": 1967,
+   "date": "1967-12-11",
+   "kind": "earthquake",
+   "name": {
+    "en": "Koyna earthquake",
+    "hi": "कोयना भूकंप",
+    "ur": "کوینا زلزلہ"
+   },
+   "place": "Koyna dam",
+   "state": "Maharashtra",
+   "lat": 17.4,
+   "lon": 73.75,
+   "strength": "M 6.3",
+   "deaths": {
+    "en": "about 180",
+    "hi": "लगभग 180",
+    "ur": "تقریباً 180"
+   },
+   "lesson": {
+    "en": "Linked to filling the Koyna reservoir: even 'safe' Zone III areas can shake, so dams are watched closely.",
+    "hi": "कोयना जलाशय भरने से जुड़ा: 'सुरक्षित' ज़ोन III भी हिल सकता है, इसलिए बाँधों की कड़ी निगरानी होती है।",
+    "ur": "کوینا ذخیرہ آب بھرنے سے جڑا: 'محفوظ' زون III بھی ہل سکتا ہے، اس لیے ڈیموں کی کڑی نگرانی ہوتی ہے۔"
+   }
+  },
+  {
+   "year": 1977,
+   "date": "1977-11-19",
+   "kind": "cyclone",
+   "name": {
+    "en": "Andhra Pradesh cyclone",
+    "hi": "आंध्र प्रदेश चक्रवात",
+    "ur": "آندھرا پردیش طوفان"
+   },
+   "place": "Krishna delta",
+   "state": "Andhra Pradesh",
+   "lat": 16.0,
+   "lon": 81.0,
+   "strength": "very severe cyclone",
+   "deaths": {
+    "en": "about 10,000",
+    "hi": "लगभग 10,000",
+    "ur": "تقریباً 10,000"
+   },
+   "lesson": {
+    "en": "A storm surge drowned delta villages; it led to cyclone shelters and warning towers along the coast.",
+    "hi": "तूफ़ानी लहर ने डेल्टा के गाँव डुबो दिए; इसके बाद तट पर चक्रवात आश्रय और चेतावनी मीनारें बनीं।",
+    "ur": "طوفانی لہر نے ڈیلٹا کے گاؤں ڈبو دیے؛ اس کے بعد ساحل پر طوفان پناہ گاہیں اور وارننگ مینار بنے۔"
+   }
+  },
+  {
+   "year": 1991,
+   "date": "1991-10-20",
+   "kind": "earthquake",
+   "name": {
+    "en": "Uttarkashi earthquake",
+    "hi": "उत्तरकाशी भूकंप",
+    "ur": "اترکاشی زلزلہ"
+   },
+   "place": "Uttarkashi",
+   "state": "Uttarakhand",
+   "lat": 30.8,
+   "lon": 78.8,
+   "strength": "M 6.8",
+   "deaths": {
+    "en": "about 770",
+    "hi": "लगभग 770",
+    "ur": "تقریباً 770"
+   },
+   "lesson": {
+    "en": "Heavy stone roofs on weak walls collapsed; tie walls and roofs together.",
+    "hi": "कमज़ोर दीवारों पर भारी पत्थर की छतें गिरीं; दीवारों और छत को आपस में बाँधें।",
+    "ur": "کمزور دیواروں پر بھاری پتھر کی چھتیں گریں؛ دیواروں اور چھت کو آپس میں باندھیں۔"
+   }
+  },
+  {
+   "year": 1993,
+   "date": "1993-09-30",
+   "kind": "earthquake",
+   "name": {
+    "en": "Latur earthquake",
+    "hi": "लातूर भूकंप",
+    "ur": "لاتور زلزلہ"
+   },
+   "place": "Killari, Latur",
+   "state": "Maharashtra",
+   "lat": 18.07,
+   "lon": 76.62,
+   "strength": "M 6.2",
+   "deaths": {
+    "en": "about 9,700",
+    "hi": "लगभग 9,700",
+    "ur": "تقریباً 9,700"
+   },
+   "lesson": {
+    "en": "A moderate quake at night in a 'low risk' area flattened heavy stone houses; it changed the zone map and building rules.",
+    "hi": "'कम जोखिम' इलाक़े में रात के मध्यम भूकंप ने भारी पत्थर के घर गिरा दिए; इसके बाद ज़ोन नक़्शा और निर्माण नियम बदले।",
+    "ur": "'کم خطرہ' علاقے میں رات کے درمیانے زلزلے نے بھاری پتھر کے گھر گرا دیے؛ اس کے بعد زون نقشہ اور تعمیراتی قواعد بدلے۔"
+   }
+  },
+  {
+   "year": 1999,
+   "date": "1999-10-29",
+   "kind": "cyclone",
+   "name": {
+    "en": "Odisha super cyclone",
+    "hi": "ओडिशा महाचक्रवात",
+    "ur": "اڈیشہ سپر سائیکلون"
+   },
+   "place": "Paradip and Ersama",
+   "state": "Odisha",
+   "lat": 20.2,
+   "lon": 86.4,
+   "strength": "super cyclone, winds about 260 km/h",
+   "deaths": {
+    "en": "about 9,900",
+    "hi": "लगभग 9,900",
+    "ur": "تقریباً 9,900"
+   },
+   "lesson": {
+    "en": "It led Odisha to build shelters, train volunteers and evacuate early, which saved lives in later cyclones.",
+    "hi": "इसके बाद ओडिशा ने आश्रय बनाए, स्वयंसेवक तैयार किए और जल्दी निकासी शुरू की, जिससे बाद के चक्रवातों में जानें बचीं।",
+    "ur": "اس کے بعد اڈیشہ نے پناہ گاہیں بنائیں، رضاکار تیار کیے اور جلد انخلا شروع کیا، جس سے بعد کے طوفانوں میں جانیں بچیں۔"
+   }
+  },
+  {
+   "year": 2001,
+   "date": "2001-01-26",
+   "kind": "earthquake",
+   "name": {
+    "en": "Bhuj (Gujarat) earthquake",
+    "hi": "भुज (गुजरात) भूकंप",
+    "ur": "بھج (گجرات) زلزلہ"
+   },
+   "place": "Kachchh",
+   "state": "Gujarat",
+   "lat": 23.4,
+   "lon": 70.2,
+   "strength": "M 7.7",
+   "deaths": {
+    "en": "about 13,800 (official count)",
+    "hi": "लगभग 13,800 (सरकारी गिनती)",
+    "ur": "تقریباً 13,800 (سرکاری گنتی)"
+   },
+   "lesson": {
+    "en": "Badly built apartment blocks fell as far as Ahmedabad; it led to the Disaster Management Act 2005 and NDMA.",
+    "hi": "ख़राब बने अपार्टमेंट अहमदाबाद तक गिरे; इसके बाद आपदा प्रबंधन अधिनियम 2005 और NDMA बने।",
+    "ur": "خراب بنے اپارٹمنٹ احمد آباد تک گرے؛ اس کے بعد ڈیزاسٹر مینجمنٹ ایکٹ 2005 اور NDMA بنے۔"
+   }
+  },
+  {
+   "year": 2004,
+   "date": "2004-12-26",
+   "kind": "tsunami",
+   "name": {
+    "en": "Indian Ocean tsunami",
+    "hi": "हिंद महासागर सुनामी",
+    "ur": "بحر ہند سونامی"
+   },
+   "place": "Tamil Nadu, Kerala, Andhra Pradesh, Puducherry, Andaman and Nicobar",
+   "state": "Tamil Nadu",
+   "lat": 10.8,
+   "lon": 79.85,
+   "strength": "M 9.1 earthquake off Sumatra",
+   "deaths": {
+    "en": "about 10,700 in India, with thousands missing",
+    "hi": "भारत में लगभग 10,700, हज़ारों लापता",
+    "ur": "ہندوستان میں تقریباً 10,700، ہزاروں لاپتہ"
+   },
+   "lesson": {
+    "en": "There was no warning system; India set up the Tsunami Early Warning Centre at INCOIS in 2007.",
+    "hi": "कोई चेतावनी प्रणाली नहीं थी; भारत ने 2007 में INCOIS में सुनामी पूर्व चेतावनी केंद्र बनाया।",
+    "ur": "کوئی وارننگ نظام نہیں تھا؛ ہندوستان نے 2007 میں INCOIS میں سونامی پیشگی وارننگ مرکز بنایا۔"
+   }
+  },
+  {
+   "year": 2005,
+   "date": "2005-10-08",
+   "kind": "earthquake",
+   "name": {
+    "en": "Kashmir earthquake",
+    "hi": "कश्मीर भूकंप",
+    "ur": "کشمیر زلزلہ"
+   },
+   "place": "Uri and Kupwara",
+   "state": "Jammu and Kashmir",
+   "lat": 34.1,
+   "lon": 74.0,
+   "strength": "M 7.6",
+   "deaths": {
+    "en": "about 1,300 in India",
+    "hi": "भारत में लगभग 1,300",
+    "ur": "ہندوستان میں تقریباً 1,300"
+   },
+   "lesson": {
+    "en": "Winter cold after the quake made shelter and warm clothing as urgent as rescue.",
+    "hi": "भूकंप के बाद की सर्दी में आश्रय और गर्म कपड़े बचाव जितने ही ज़रूरी हो गए।",
+    "ur": "زلزلے کے بعد کی سردی میں پناہ اور گرم کپڑے بچاؤ جتنے ہی ضروری ہو گئے۔"
+   }
+  },
+  {
+   "year": 2011,
+   "date": "2011-09-18",
+   "kind": "earthquake",
+   "name": {
+    "en": "Sikkim earthquake",
+    "hi": "सिक्किम भूकंप",
+    "ur": "سکم زلزلہ"
+   },
+   "place": "Sikkim-Nepal border",
+   "state": "Sikkim",
+   "lat": 27.7,
+   "lon": 88.15,
+   "strength": "M 6.9",
+   "deaths": {
+    "en": "about 60 in India",
+    "hi": "भारत में लगभग 60",
+    "ur": "ہندوستان میں تقریباً 60"
+   },
+   "lesson": {
+    "en": "Landslides blocked roads for days; hill areas need stockpiles and helicopter landing spots.",
+    "hi": "भूस्खलन से कई दिन सड़कें बंद रहीं; पहाड़ी इलाक़ों में भंडार और हेलीपैड ज़रूरी।",
+    "ur": "لینڈ سلائیڈ سے کئی دن سڑکیں بند رہیں؛ پہاڑی علاقوں میں ذخیرہ اور ہیلی پیڈ ضروری۔"
+   }
+  },
+  {
+   "year": 2013,
+   "date": "2013-06-16",
+   "kind": "flood",
+   "name": {
+    "en": "Kedarnath floods",
+    "hi": "केदारनाथ बाढ़",
+    "ur": "کیدارناتھ سیلاب"
+   },
+   "place": "Kedarnath and Mandakini valley",
+   "state": "Uttarakhand",
+   "lat": 30.73,
+   "lon": 79.07,
+   "strength": "cloudburst and glacial lake burst",
+   "deaths": {
+    "en": "about 6,000 dead or missing",
+    "hi": "लगभग 6,000 मृत या लापता",
+    "ur": "تقریباً 6,000 ہلاک یا لاپتہ"
+   },
+   "lesson": {
+    "en": "Pilgrims crowded a narrow valley during extreme rain; heed rain warnings in the hills and avoid river banks.",
+    "hi": "भीषण बारिश में तीर्थयात्री तंग घाटी में थे; पहाड़ों में बारिश की चेतावनी मानें और नदी किनारों से बचें।",
+    "ur": "شدید بارش میں زائرین تنگ وادی میں تھے؛ پہاڑوں میں بارش کی وارننگ مانیں اور دریا کے کناروں سے بچیں۔"
+   }
+  },
+  {
+   "year": 2013,
+   "date": "2013-10-12",
+   "kind": "cyclone",
+   "name": {
+    "en": "Cyclone Phailin",
+    "hi": "चक्रवात फ़ैलिन",
+    "ur": "طوفان فائلن"
+   },
+   "place": "Gopalpur",
+   "state": "Odisha",
+   "lat": 19.3,
+   "lon": 84.9,
+   "strength": "very severe cyclone",
+   "deaths": {
+    "en": "about 45",
+    "hi": "लगभग 45",
+    "ur": "تقریباً 45"
+   },
+   "lesson": {
+    "en": "Nearly a million people were moved in time: early warning and evacuation work.",
+    "hi": "लगभग दस लाख लोगों को समय पर हटाया गया: जल्दी चेतावनी और निकासी काम करती है।",
+    "ur": "تقریباً دس لاکھ لوگوں کو وقت پر ہٹایا گیا: جلد وارننگ اور انخلا کام کرتا ہے۔"
+   }
+  },
+  {
+   "year": 2014,
+   "date": "2014-09-05",
+   "kind": "flood",
+   "name": {
+    "en": "Jammu and Kashmir floods",
+    "hi": "जम्मू-कश्मीर बाढ़",
+    "ur": "جموں و کشمیر سیلاب"
+   },
+   "place": "Srinagar and the Jhelum valley",
+   "state": "Jammu and Kashmir",
+   "lat": 34.08,
+   "lon": 74.8,
+   "strength": "Jhelum burst its banks",
+   "deaths": {
+    "en": "about 300",
+    "hi": "लगभग 300",
+    "ur": "تقریباً 300"
+   },
+   "lesson": {
+    "en": "Cities on rivers need flood plans; keep documents and medicines up high.",
+    "hi": "नदियों के किनारे के शहरों को बाढ़ योजना चाहिए; काग़ज़ात और दवाइयाँ ऊँचाई पर रखें।",
+    "ur": "دریاؤں کے کنارے کے شہروں کو سیلاب منصوبہ چاہیے؛ کاغذات اور دوائیں اونچائی پر رکھیں۔"
+   }
+  },
+  {
+   "year": 2015,
+   "date": "2015-04-25",
+   "kind": "earthquake",
+   "name": {
+    "en": "Nepal (Gorkha) earthquake",
+    "hi": "नेपाल (गोरखा) भूकंप",
+    "ur": "نیپال (گورکھا) زلزلہ"
+   },
+   "place": "Gorkha, Nepal; felt across north India",
+   "state": "Bihar",
+   "lat": 28.23,
+   "lon": 84.73,
+   "strength": "M 7.8",
+   "deaths": {
+    "en": "about 8,900 in total, about 78 in India",
+    "hi": "कुल लगभग 8,900, भारत में लगभग 78",
+    "ur": "کل تقریباً 8,900، ہندوستان میں تقریباً 78"
+   },
+   "lesson": {
+    "en": "Shaking reached Delhi and Patna; India's NDRF led one of its largest rescue missions abroad.",
+    "hi": "झटके दिल्ली और पटना तक पहुँचे; भारत के NDRF ने विदेश में अपना सबसे बड़ा बचाव अभियान चलाया।",
+    "ur": "جھٹکے دہلی اور پٹنہ تک پہنچے؛ ہندوستان کے NDRF نے بیرون ملک اپنا سب سے بڑا امدادی مشن چلایا۔"
+   }
+  },
+  {
+   "year": 2015,
+   "date": "2015-05-24",
+   "kind": "heat",
+   "name": {
+    "en": "Heatwave in Andhra Pradesh and Telangana",
+    "hi": "आंध्र प्रदेश और तेलंगाना में लू",
+    "ur": "آندھرا پردیش اور تلنگانہ میں لو"
+   },
+   "place": "Andhra Pradesh and Telangana",
+   "state": "Telangana",
+   "lat": 17.4,
+   "lon": 79.0,
+   "strength": "maximums about 45-47 C",
+   "deaths": {
+    "en": "about 2,300 across India",
+    "hi": "पूरे भारत में लगभग 2,300",
+    "ur": "پورے ہندوستان میں تقریباً 2,300"
+   },
+   "lesson": {
+    "en": "Heat kills quietly: cities now make Heat Action Plans with cool shelters, water points and early warnings.",
+    "hi": "गर्मी चुपचाप जान लेती है: शहर अब ठंडे आश्रय, पानी के स्थान और जल्दी चेतावनी के साथ हीट एक्शन प्लान बनाते हैं।",
+    "ur": "گرمی خاموشی سے جان لیتی ہے: شہر اب ٹھنڈی پناہ گاہوں، پانی کے مقامات اور جلد وارننگ کے ساتھ ہیٹ ایکشن پلان بناتے ہیں۔"
+   }
+  },
+  {
+   "year": 2018,
+   "date": "2018-08-15",
+   "kind": "flood",
+   "name": {
+    "en": "Kerala floods",
+    "hi": "केरल बाढ़",
+    "ur": "کیرالہ سیلاب"
+   },
+   "place": "Most of Kerala",
+   "state": "Kerala",
+   "lat": 9.9,
+   "lon": 76.5,
+   "strength": "heaviest monsoon rain in a century",
+   "deaths": {
+    "en": "about 480",
+    "hi": "लगभग 480",
+    "ur": "تقریباً 480"
+   },
+   "lesson": {
+    "en": "Fishers with boats rescued thousands: local volunteers are the first responders.",
+    "hi": "नावों वाले मछुआरों ने हज़ारों को बचाया: स्थानीय स्वयंसेवक सबसे पहले मदद करते हैं।",
+    "ur": "کشتیوں والے ماہی گیروں نے ہزاروں کو بچایا: مقامی رضاکار سب سے پہلے مدد کرتے ہیں۔"
+   }
+  },
+  {
+   "year": 2019,
+   "date": "2019-05-03",
+   "kind": "cyclone",
+   "name": {
+    "en": "Cyclone Fani",
+    "hi": "चक्रवात फ़ानी",
+    "ur": "طوفان فانی"
+   },
+   "place": "Puri",
+   "state": "Odisha",
+   "lat": 19.8,
+   "lon": 85.8,
+   "strength": "extremely severe cyclone",
+   "deaths": {
+    "en": "about 64 in Odisha",
+    "hi": "ओडिशा में लगभग 64",
+    "ur": "اڈیشہ میں تقریباً 64"
+   },
+   "lesson": {
+    "en": "More than a million people were evacuated in about two days.",
+    "hi": "लगभग दो दिनों में दस लाख से ज़्यादा लोगों को हटाया गया।",
+    "ur": "تقریباً دو دنوں میں دس لاکھ سے زیادہ لوگوں کو ہٹایا گیا۔"
+   }
+  },
+  {
+   "year": 2023,
+   "date": "2023-10-04",
+   "kind": "flood",
+   "name": {
+    "en": "Sikkim glacial lake flood",
+    "hi": "सिक्किम हिमनद झील बाढ़",
+    "ur": "سکم برفانی جھیل سیلاب"
+   },
+   "place": "Teesta valley",
+   "state": "Sikkim",
+   "lat": 27.9,
+   "lon": 88.5,
+   "strength": "South Lhonak lake burst and a dam broke",
+   "deaths": {
+    "en": "about 100 dead or missing",
+    "hi": "लगभग 100 मृत या लापता",
+    "ur": "تقریباً 100 ہلاک یا لاپتہ"
+   },
+   "lesson": {
+    "en": "Glacial lakes are growing as the climate warms; they need sensors and warning sirens downstream.",
+    "hi": "जलवायु गरम होने से हिमनद झीलें बढ़ रही हैं; उन्हें सेंसर और नीचे के इलाक़ों में चेतावनी सायरन चाहिए।",
+    "ur": "آب و ہوا گرم ہونے سے برفانی جھیلیں بڑھ رہی ہیں؛ انہیں سینسر اور نیچے کے علاقوں میں وارننگ سائرن چاہیے۔"
+   }
+  },
+  {
+   "year": 2023,
+   "date": "2023-06-15",
+   "kind": "cyclone",
+   "name": {
+    "en": "Cyclone Biparjoy",
+    "hi": "चक्रवात बिपरजॉय",
+    "ur": "طوفان بپرجوئے"
+   },
+   "place": "Kachchh coast",
+   "state": "Gujarat",
+   "lat": 23.2,
+   "lon": 68.6,
+   "strength": "very severe cyclone",
+   "deaths": {
+    "en": "very few, after about 1 lakh people were moved",
+    "hi": "बहुत कम, लगभग 1 लाख लोगों को हटाने के बाद",
+    "ur": "بہت کم، تقریباً 1 لاکھ لوگوں کو ہٹانے کے بعد"
+   },
+   "lesson": {
+    "en": "A 'zero casualty' goal with early evacuation of coastal villages.",
+    "hi": "तटीय गाँवों की जल्दी निकासी के साथ 'शून्य हताहत' लक्ष्य।",
+    "ur": "ساحلی گاؤں کے جلد انخلا کے ساتھ 'صفر ہلاکت' کا ہدف۔"
+   }
+  },
+  {
+   "year": 2024,
+   "date": "2024-07-30",
+   "kind": "landslide",
+   "name": {
+    "en": "Wayanad landslides",
+    "hi": "वायनाड भूस्खलन",
+    "ur": "وایناڈ لینڈ سلائیڈ"
+   },
+   "place": "Mundakkai and Chooralmala",
+   "state": "Kerala",
+   "lat": 11.5,
+   "lon": 76.15,
+   "strength": "debris flows after extreme rain",
+   "deaths": {
+    "en": "more than 250 dead or missing",
+    "hi": "250 से ज़्यादा मृत या लापता",
+    "ur": "250 سے زیادہ ہلاک یا لاپتہ"
+   },
+   "lesson": {
+    "en": "Night-time slides after days of rain: leave steep slopes early when red rain alerts are out.",
+    "hi": "कई दिनों की बारिश के बाद रात में भूस्खलन: लाल बारिश चेतावनी पर खड़ी ढलानें जल्दी छोड़ें।",
+    "ur": "کئی دنوں کی بارش کے بعد رات میں لینڈ سلائیڈ: سرخ بارش وارننگ پر کھڑی ڈھلوانیں جلدی چھوڑیں۔"
+   }
+  }
+ ],
+ "kids_explain": [
+  {
+   "icon": "public",
+   "title": {
+    "en": "Why does the ground shake?",
+    "hi": "ज़मीन क्यों हिलती है?",
+    "ur": "زمین کیوں ہلتی ہے؟"
+   },
+   "text": {
+    "en": "Earth's outer shell is broken into huge plates that move as slowly as your fingernails grow. India's plate pushes into Asia by about 5 cm a year. Rocks bend, then suddenly slip: that slip sends out waves we feel as an earthquake. The push also built the Himalaya.",
+    "hi": "पृथ्वी का बाहरी खोल बड़ी-बड़ी प्लेटों में टूटा है जो उतनी धीरे खिसकती हैं जितनी आपके नाख़ून बढ़ते हैं। भारत की प्लेट हर साल लगभग 5 सेमी एशिया में धँसती है। चट्टानें मुड़ती हैं, फिर अचानक खिसकती हैं: उसी से लहरें निकलती हैं जिन्हें हम भूकंप कहते हैं। इसी धक्के से हिमालय बना।",
+    "ur": "زمین کا بیرونی خول بڑی بڑی پلیٹوں میں ٹوٹا ہے جو اتنی آہستہ کھسکتی ہیں جتنے آپ کے ناخن بڑھتے ہیں۔ ہندوستان کی پلیٹ ہر سال تقریباً 5 سینٹی میٹر ایشیا میں دھنستی ہے۔ چٹانیں مڑتی ہیں، پھر اچانک کھسکتی ہیں: اسی سے لہریں نکلتی ہیں جنہیں ہم زلزلہ کہتے ہیں۔ اسی دھکے سے ہمالیہ بنا۔"
+   }
+  },
+  {
+   "icon": "speed",
+   "title": {
+    "en": "Magnitude and intensity",
+    "hi": "परिमाण और तीव्रता",
+    "ur": "شدت اور اثر"
+   },
+   "text": {
+    "en": "Magnitude is how big the quake is at its source: one number. Each step up releases about 32 times more energy. Intensity is how strongly it shakes where you are: it is high near the quake and on soft soil, and low far away.",
+    "hi": "परिमाण बताता है कि भूकंप अपने स्रोत पर कितना बड़ा है: एक ही संख्या। हर एक अंक ऊपर लगभग 32 गुना ज़्यादा ऊर्जा। तीव्रता बताती है कि आपकी जगह पर कितना हिला: भूकंप के पास और नरम मिट्टी पर ज़्यादा, दूर कम।",
+    "ur": "شدت (میگنی ٹیوڈ) بتاتی ہے کہ زلزلہ اپنے مرکز پر کتنا بڑا ہے: ایک ہی عدد۔ ہر ایک درجہ اوپر تقریباً 32 گنا زیادہ توانائی۔ اثر (انٹینسٹی) بتاتا ہے کہ آپ کی جگہ پر کتنا ہلا: زلزلے کے پاس اور نرم مٹی پر زیادہ، دور کم۔"
+   }
+  },
+  {
+   "icon": "cyclone",
+   "title": {
+    "en": "How does a cyclone form?",
+    "hi": "चक्रवात कैसे बनता है?",
+    "ur": "سمندری طوفان کیسے بنتا ہے؟"
+   },
+   "text": {
+    "en": "Over warm sea water (above about 26 C) air rises, cools and forms huge clouds. More air rushes in and the Earth's spin makes it whirl. The Bay of Bengal and the Arabian Sea make cyclones mostly in April-June and October-December.",
+    "hi": "गरम समुद्री पानी (लगभग 26 डिग्री से ऊपर) पर हवा ऊपर उठती है, ठंडी होकर बड़े बादल बनाती है। और हवा अंदर आती है और पृथ्वी के घूमने से वह चक्कर खाने लगती है। बंगाल की खाड़ी और अरब सागर में चक्रवात ज़्यादातर अप्रैल-जून और अक्टूबर-दिसंबर में बनते हैं।",
+    "ur": "گرم سمندری پانی (تقریباً 26 ڈگری سے اوپر) پر ہوا اوپر اٹھتی ہے، ٹھنڈی ہو کر بڑے بادل بناتی ہے۔ مزید ہوا اندر آتی ہے اور زمین کی گردش سے وہ چکر کھانے لگتی ہے۔ خلیج بنگال اور بحیرہ عرب میں طوفان زیادہ تر اپریل تا جون اور اکتوبر تا دسمبر بنتے ہیں۔"
+   }
+  },
+  {
+   "icon": "flood",
+   "title": {
+    "en": "Why do floods happen?",
+    "hi": "बाढ़ क्यों आती है?",
+    "ur": "سیلاب کیوں آتا ہے؟"
+   },
+   "text": {
+    "en": "When more rain falls than the ground can soak up and the river can carry, water spills over. Cutting forests, paving land and blocking drains make floods worse; wetlands and trees help.",
+    "hi": "जब ज़मीन के सोखने और नदी के बहा ले जाने से ज़्यादा बारिश होती है, तो पानी बाहर फैलता है। जंगल काटना, ज़मीन पक्की करना और नाले रोकना बाढ़ बढ़ाते हैं; दलदली ज़मीन और पेड़ मदद करते हैं।",
+    "ur": "جب زمین کے جذب کرنے اور دریا کے بہا لے جانے سے زیادہ بارش ہوتی ہے تو پانی باہر پھیلتا ہے۔ جنگل کاٹنا، زمین پکی کرنا اور نالے روکنا سیلاب بڑھاتے ہیں؛ دلدلی زمین اور درخت مدد کرتے ہیں۔"
+   }
+  },
+  {
+   "icon": "thermostat",
+   "title": {
+    "en": "Why is heat dangerous?",
+    "hi": "गर्मी ख़तरनाक क्यों है?",
+    "ur": "گرمی خطرناک کیوں ہے؟"
+   },
+   "text": {
+    "en": "Your body cools itself by sweating. When it is very hot and humid, sweat cannot dry and the body overheats. Drink water, rest in the shade and tell an adult if someone feels dizzy.",
+    "hi": "शरीर पसीने से ख़ुद को ठंडा करता है। बहुत गर्म और उमस में पसीना सूख नहीं पाता और शरीर बहुत गरम हो जाता है। पानी पिएँ, छाँव में आराम करें और किसी को चक्कर आए तो बड़ों को बताएँ।",
+    "ur": "جسم پسینے سے خود کو ٹھنڈا کرتا ہے۔ بہت گرمی اور حبس میں پسینہ سوکھ نہیں پاتا اور جسم بہت گرم ہو جاتا ہے۔ پانی پئیں، سائے میں آرام کریں اور کسی کو چکر آئے تو بڑوں کو بتائیں۔"
+   }
+  }
+ ],
+ "drills": [
+  {
+   "title": {
+    "en": "Earthquake drill at school",
+    "hi": "स्कूल में भूकंप अभ्यास",
+    "ur": "اسکول میں زلزلہ مشق"
+   },
+   "steps": [
+    {
+     "en": "The teacher calls 'Earthquake!' or rings a bell.",
+     "hi": "शिक्षक 'भूकंप!' बोलें या घंटी बजाएँ।",
+     "ur": "استاد 'زلزلہ!' بولیں یا گھنٹی بجائیں۔"
+    },
+    {
+     "en": "DROP: get down on hands and knees.",
+     "hi": "झुको: हाथों और घुटनों के बल नीचे।",
+     "ur": "جھکو: ہاتھوں اور گھٹنوں کے بل نیچے۔"
+    },
+    {
+     "en": "COVER: get under the desk and protect your head and neck.",
+     "hi": "ढको: मेज़ के नीचे जाएँ और सिर-गर्दन बचाएँ।",
+     "ur": "ڈھکو: میز کے نیچے جائیں اور سر و گردن بچائیں۔"
+    },
+    {
+     "en": "HOLD ON: hold the desk leg until the shaking stops (count to 60).",
+     "hi": "पकड़ो: झटके रुकने तक मेज़ का पाया पकड़े रहें (60 तक गिनें)।",
+     "ur": "پکڑو: جھٹکے رکنے تک میز کا پایہ پکڑے رہیں (60 تک گنیں)۔"
+    },
+    {
+     "en": "Walk out in a line, no running, no pushing, to the open ground. The teacher counts everyone.",
+     "hi": "लाइन में चलकर, बिना भागे, बिना धक्का दिए, खुले मैदान में जाएँ। शिक्षक सबको गिनें।",
+     "ur": "قطار میں چل کر، بغیر بھاگے، بغیر دھکا دیے، کھلے میدان میں جائیں۔ استاد سب کو گنیں۔"
+    }
+   ]
+  },
+  {
+   "title": {
+    "en": "Family plan drill",
+    "hi": "परिवार योजना अभ्यास",
+    "ur": "خاندانی منصوبہ مشق"
+   },
+   "steps": [
+    {
+     "en": "Choose a meeting place near home and one outside the neighbourhood.",
+     "hi": "घर के पास एक और मोहल्ले के बाहर एक मिलने की जगह चुनें।",
+     "ur": "گھر کے پاس ایک اور محلے سے باہر ایک ملنے کی جگہ چنیں۔"
+    },
+    {
+     "en": "Everyone learns one phone number by heart and 112.",
+     "hi": "हर कोई एक फ़ोन नंबर और 112 याद करे।",
+     "ur": "ہر کوئی ایک فون نمبر اور 112 یاد کرے۔"
+    },
+    {
+     "en": "Practise turning off the gas and the main electricity switch with an adult.",
+     "hi": "बड़ों के साथ गैस और मेन बिजली स्विच बंद करने का अभ्यास करें।",
+     "ur": "بڑوں کے ساتھ گیس اور مین بجلی سوئچ بند کرنے کی مشق کریں۔"
+    },
+    {
+     "en": "Check the emergency kit every six months.",
+     "hi": "हर छह महीने आपातकालीन किट जाँचें।",
+     "ur": "ہر چھ مہینے ایمرجنسی کٹ چیک کریں۔"
+    }
+   ]
+  }
+ ],
+ "quiz": {
+  "earthquake": [
+   {
+    "q": {
+     "en": "The shaking starts while you are in class. What first?",
+     "hi": "कक्षा में हों और झटके शुरू हों। सबसे पहले क्या?",
+     "ur": "کلاس میں ہوں اور جھٹکے شروع ہوں۔ سب سے پہلے کیا؟"
+    },
+    "options": [
+     {
+      "en": "Run to the door",
+      "hi": "दरवाज़े की ओर भागें",
+      "ur": "دروازے کی طرف بھاگیں"
+     },
+     {
+      "en": "Drop, cover and hold on",
+      "hi": "झुको, ढको और पकड़ो",
+      "ur": "جھکو، ڈھکو اور پکڑو"
+     },
+     {
+      "en": "Stand near the window",
+      "hi": "खिड़की के पास खड़े हों",
+      "ur": "کھڑکی کے پاس کھڑے ہوں"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "en": "Most injuries come from falling things and running; drop, cover and hold on until it stops.",
+     "hi": "ज़्यादातर चोटें गिरती चीज़ों और भागने से लगती हैं; रुकने तक झुको, ढको और पकड़ो।",
+     "ur": "زیادہ تر چوٹیں گرتی چیزوں اور بھاگنے سے لگتی ہیں؛ رکنے تک جھکو، ڈھکو اور پکڑو۔"
+    }
+   },
+   {
+    "q": {
+     "en": "A magnitude 7 quake releases about how much more energy than a magnitude 6?",
+     "hi": "परिमाण 7 का भूकंप परिमाण 6 से लगभग कितनी ज़्यादा ऊर्जा छोड़ता है?",
+     "ur": "شدت 7 کا زلزلہ شدت 6 سے تقریباً کتنی زیادہ توانائی چھوڑتا ہے؟"
+    },
+    "options": [
+     {
+      "en": "2 times",
+      "hi": "2 गुना",
+      "ur": "2 گنا"
+     },
+     {
+      "en": "10 times",
+      "hi": "10 गुना",
+      "ur": "10 گنا"
+     },
+     {
+      "en": "32 times",
+      "hi": "32 गुना",
+      "ur": "32 گنا"
+     }
+    ],
+    "answer": 2,
+    "why": {
+     "en": "Each step of magnitude is about 32 times more energy (10 to the power 1.5).",
+     "hi": "परिमाण का हर एक अंक लगभग 32 गुना ज़्यादा ऊर्जा है (10 की घात 1.5)।",
+     "ur": "شدت کا ہر ایک درجہ تقریباً 32 گنا زیادہ توانائی ہے (10 کی طاقت 1.5)۔"
+    }
+   },
+   {
+    "q": {
+     "en": "Which Indian zone has the highest earthquake risk under the code in force?",
+     "hi": "लागू कोड में किस ज़ोन में भूकंप का ख़तरा सबसे ज़्यादा है?",
+     "ur": "نافذ کوڈ میں کس زون میں زلزلے کا خطرہ سب سے زیادہ ہے؟"
+    },
+    "options": [
+     {
+      "en": "Zone II",
+      "hi": "ज़ोन II",
+      "ur": "زون II"
+     },
+     {
+      "en": "Zone V",
+      "hi": "ज़ोन V",
+      "ur": "زون V"
+     },
+     {
+      "en": "Zone III",
+      "hi": "ज़ोन III",
+      "ur": "زون III"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "en": "Zone V, such as northeast India, Kachchh and parts of the Himalaya, has the highest risk.",
+     "hi": "ज़ोन V, जैसे पूर्वोत्तर भारत, कच्छ और हिमालय के हिस्से, सबसे ज़्यादा जोखिम में हैं।",
+     "ur": "زون V، جیسے شمال مشرقی ہندوستان، کچھ اور ہمالیہ کے حصے، سب سے زیادہ خطرے میں ہیں۔"
+    }
+   },
+   {
+    "q": {
+     "en": "After a big quake, smaller ones keep coming. They are called...",
+     "hi": "बड़े भूकंप के बाद छोटे झटके आते रहते हैं। उन्हें कहते हैं...",
+     "ur": "بڑے زلزلے کے بعد چھوٹے جھٹکے آتے رہتے ہیں۔ انہیں کہتے ہیں..."
+    },
+    "options": [
+     {
+      "en": "Aftershocks",
+      "hi": "बाद के झटके (आफ़्टरशॉक)",
+      "ur": "آفٹر شاکس"
+     },
+     {
+      "en": "Tsunamis",
+      "hi": "सुनामी",
+      "ur": "سونامی"
+     },
+     {
+      "en": "Landslides",
+      "hi": "भूस्खलन",
+      "ur": "لینڈ سلائیڈ"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "en": "Aftershocks can last weeks; stay out of damaged buildings.",
+     "hi": "बाद के झटके हफ़्तों चल सकते हैं; क्षतिग्रस्त इमारतों से दूर रहें।",
+     "ur": "آفٹر شاکس ہفتوں چل سکتے ہیں؛ متاثرہ عمارتوں سے دور رہیں۔"
+    }
+   },
+   {
+    "q": {
+     "en": "At the beach the sea suddenly pulls far back after shaking. What do you do?",
+     "hi": "झटकों के बाद समुद्र अचानक बहुत पीछे हट जाए। आप क्या करेंगे?",
+     "ur": "جھٹکوں کے بعد سمندر اچانک بہت پیچھے ہٹ جائے۔ آپ کیا کریں گے؟"
+    },
+    "options": [
+     {
+      "en": "Collect shells",
+      "hi": "सीपियाँ बटोरें",
+      "ur": "سیپیاں چنیں"
+     },
+     {
+      "en": "Run to high ground",
+      "hi": "ऊँची जगह भागें",
+      "ur": "اونچی جگہ بھاگیں"
+     },
+     {
+      "en": "Take photos",
+      "hi": "फ़ोटो लें",
+      "ur": "تصویریں لیں"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "en": "The sea pulling back is a natural tsunami warning: go to high ground at once.",
+     "hi": "समुद्र का पीछे हटना सुनामी का प्राकृतिक संकेत है: तुरंत ऊँची जगह जाएँ।",
+     "ur": "سمندر کا پیچھے ہٹنا سونامی کی قدرتی نشانی ہے: فوراً اونچی جگہ جائیں۔"
+    }
+   }
+  ],
+  "weather": [
+   {
+    "q": {
+     "en": "Which is safest during a lightning storm?",
+     "hi": "बिजली वाले तूफ़ान में सबसे सुरक्षित क्या है?",
+     "ur": "بجلی والے طوفان میں سب سے محفوظ کیا ہے؟"
+    },
+    "options": [
+     {
+      "en": "Under a tall tree",
+      "hi": "ऊँचे पेड़ के नीचे",
+      "ur": "اونچے درخت کے نیچے"
+     },
+     {
+      "en": "Inside a building",
+      "hi": "इमारत के अंदर",
+      "ur": "عمارت کے اندر"
+     },
+     {
+      "en": "In an open field",
+      "hi": "खुले खेत में",
+      "ur": "کھلے کھیت میں"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "en": "Go indoors; trees and open fields attract lightning.",
+     "hi": "अंदर जाएँ; पेड़ और खुले खेत बिजली को खींचते हैं।",
+     "ur": "اندر جائیں؛ درخت اور کھلے کھیت بجلی کو کھینچتے ہیں۔"
+    }
+   },
+   {
+    "q": {
+     "en": "How deep can moving flood water knock you down?",
+     "hi": "बहता बाढ़ का पानी कितनी गहराई पर आपको गिरा सकता है?",
+     "ur": "بہتا سیلابی پانی کتنی گہرائی پر آپ کو گرا سکتا ہے؟"
+    },
+    "options": [
+     {
+      "en": "15 cm",
+      "hi": "15 सेमी",
+      "ur": "15 سینٹی میٹر"
+     },
+     {
+      "en": "1 metre",
+      "hi": "1 मीटर",
+      "ur": "1 میٹر"
+     },
+     {
+      "en": "2 metres",
+      "hi": "2 मीटर",
+      "ur": "2 میٹر"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "en": "Just 15 cm of fast water can knock an adult over. Never walk through it.",
+     "hi": "सिर्फ़ 15 सेमी तेज़ पानी किसी बड़े को गिरा सकता है। उसमें कभी न चलें।",
+     "ur": "صرف 15 سینٹی میٹر تیز پانی کسی بڑے کو گرا سکتا ہے۔ اس میں کبھی نہ چلیں۔"
+    }
+   },
+   {
+    "q": {
+     "en": "IMD calls it a heatwave in the plains when the maximum reaches at least...",
+     "hi": "मैदानों में IMD लू तब कहता है जब अधिकतम तापमान कम से कम...",
+     "ur": "میدانوں میں IMD لو تب کہتا ہے جب زیادہ سے زیادہ درجہ حرارت کم از کم..."
+    },
+    "options": [
+     {
+      "en": "35 C",
+      "hi": "35 डिग्री",
+      "ur": "35 ڈگری"
+     },
+     {
+      "en": "40 C and well above normal, or 45 C",
+      "hi": "40 डिग्री और सामान्य से काफ़ी ऊपर, या 45 डिग्री",
+      "ur": "40 ڈگری اور معمول سے کافی اوپر، یا 45 ڈگری"
+     },
+     {
+      "en": "50 C",
+      "hi": "50 डिग्री",
+      "ur": "50 ڈگری"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "en": "40 C plus 4.5 C or more above normal, or 45 C on its own.",
+     "hi": "40 डिग्री और सामान्य से 4.5 डिग्री या ज़्यादा, या अकेले 45 डिग्री।",
+     "ur": "40 ڈگری اور معمول سے 4.5 ڈگری یا زیادہ، یا اکیلے 45 ڈگری۔"
+    }
+   },
+   {
+    "q": {
+     "en": "Why should you never run a coal stove in a closed room in winter?",
+     "hi": "सर्दी में बंद कमरे में कोयले की अँगीठी क्यों नहीं जलानी चाहिए?",
+     "ur": "سردی میں بند کمرے میں کوئلے کی انگیٹھی کیوں نہیں جلانی چاہیے؟"
+    },
+    "options": [
+     {
+      "en": "It wastes coal",
+      "hi": "कोयला बर्बाद होता है",
+      "ur": "کوئلہ ضائع ہوتا ہے"
+     },
+     {
+      "en": "Carbon monoxide can kill you in your sleep",
+      "hi": "कार्बन मोनोऑक्साइड नींद में जान ले सकती है",
+      "ur": "کاربن مونو آکسائیڈ نیند میں جان لے سکتی ہے"
+     },
+     {
+      "en": "It is too bright",
+      "hi": "बहुत रोशनी होती है",
+      "ur": "بہت روشنی ہوتی ہے"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "en": "The gas has no smell and kills silently; keep a window open or put the fire out before sleeping.",
+     "hi": "इस गैस में गंध नहीं होती और यह चुपचाप मारती है; खिड़की खुली रखें या सोने से पहले आग बुझाएँ।",
+     "ur": "اس گیس میں بو نہیں ہوتی اور یہ خاموشی سے مارتی ہے؛ کھڑکی کھلی رکھیں یا سونے سے پہلے آگ بجھائیں۔"
+    }
+   },
+   {
+    "q": {
+     "en": "What does the calm 'eye' of a cyclone mean?",
+     "hi": "चक्रवात की शांत 'आँख' का क्या मतलब है?",
+     "ur": "طوفان کی پرسکون 'آنکھ' کا کیا مطلب ہے؟"
+    },
+    "options": [
+     {
+      "en": "It is over",
+      "hi": "ख़त्म हो गया",
+      "ur": "ختم ہو گیا"
+     },
+     {
+      "en": "The other side is coming",
+      "hi": "दूसरा हिस्सा आने वाला है",
+      "ur": "دوسرا حصہ آنے والا ہے"
+     },
+     {
+      "en": "It is time to go fishing",
+      "hi": "मछली पकड़ने का समय",
+      "ur": "مچھلی پکڑنے کا وقت"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "en": "Winds return from the opposite direction; stay inside until officials say it is over.",
+     "hi": "हवा उल्टी दिशा से लौटती है; अधिकारी कहें तब तक अंदर रहें।",
+     "ur": "ہوا الٹی سمت سے لوٹتی ہے؛ حکام کہیں تب تک اندر رہیں۔"
+    }
+   }
+  ],
+  "prepare": [
+   {
+    "q": {
+     "en": "Which number works for police, fire and ambulance anywhere in India?",
+     "hi": "भारत में कहीं भी पुलिस, दमकल और एम्बुलेंस के लिए कौन सा नंबर?",
+     "ur": "ہندوستان میں کہیں بھی پولیس، فائر اور ایمبولینس کے لیے کون سا نمبر؟"
+    },
+    "options": [
+     {
+      "en": "112",
+      "hi": "112",
+      "ur": "112"
+     },
+     {
+      "en": "911",
+      "hi": "911",
+      "ur": "911"
+     },
+     {
+      "en": "1000",
+      "hi": "1000",
+      "ur": "1000"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "en": "112 is India's single emergency number.",
+     "hi": "112 भारत का एक आपातकालीन नंबर है।",
+     "ur": "112 ہندوستان کا واحد ایمرجنسی نمبر ہے۔"
+    }
+   },
+   {
+    "q": {
+     "en": "Which app gives India's official disaster alerts for your location?",
+     "hi": "कौन सा ऐप आपकी जगह के लिए भारत की आधिकारिक आपदा चेतावनी देता है?",
+     "ur": "کون سی ایپ آپ کی جگہ کے لیے ہندوستان کی سرکاری آفات وارننگ دیتی ہے؟"
+    },
+    "options": [
+     {
+      "en": "SACHET",
+      "hi": "सचेत (SACHET)",
+      "ur": "سچیت (SACHET)"
+     },
+     {
+      "en": "Any game",
+      "hi": "कोई गेम",
+      "ur": "کوئی گیم"
+     },
+     {
+      "en": "A shopping app",
+      "hi": "शॉपिंग ऐप",
+      "ur": "شاپنگ ایپ"
+     }
+    ],
+    "answer": 0,
+    "why": {
+     "en": "SACHET is NDMA's alert system; it brings warnings from IMD, CWC, INCOIS and others.",
+     "hi": "SACHET NDMA की चेतावनी प्रणाली है; इसमें IMD, CWC, INCOIS आदि की चेतावनियाँ आती हैं।",
+     "ur": "SACHET NDMA کا وارننگ نظام ہے؛ اس میں IMD، CWC، INCOIS وغیرہ کی وارننگز آتی ہیں۔"
+    }
+   },
+   {
+    "q": {
+     "en": "How much drinking water should an emergency kit have?",
+     "hi": "आपातकालीन किट में कितना पीने का पानी होना चाहिए?",
+     "ur": "ایمرجنسی کٹ میں کتنا پینے کا پانی ہونا چاہیے؟"
+    },
+    "options": [
+     {
+      "en": "One glass",
+      "hi": "एक गिलास",
+      "ur": "ایک گلاس"
+     },
+     {
+      "en": "About 3-4 litres per person per day for 3 days",
+      "hi": "हर व्यक्ति के लिए रोज़ लगभग 3-4 लीटर, 3 दिन के लिए",
+      "ur": "ہر شخص کے لیے روزانہ تقریباً 3-4 لیٹر، 3 دن کے لیے"
+     },
+     {
+      "en": "None",
+      "hi": "कुछ नहीं",
+      "ur": "کچھ نہیں"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "en": "Plan for at least three days; help may take time to arrive.",
+     "hi": "कम से कम तीन दिन की योजना बनाएँ; मदद आने में समय लग सकता है।",
+     "ur": "کم از کم تین دن کا منصوبہ بنائیں؛ مدد آنے میں وقت لگ سکتا ہے۔"
+    }
+   },
+   {
+    "q": {
+     "en": "Someone asks you to send money by UPI 'for flood victims' from an unknown number. You...",
+     "hi": "अनजान नंबर से कोई 'बाढ़ पीड़ितों के लिए' UPI से पैसे माँगे। आप...",
+     "ur": "انجان نمبر سے کوئی 'سیلاب متاثرین کے لیے' UPI سے پیسے مانگے۔ آپ..."
+    },
+    "options": [
+     {
+      "en": "Pay quickly",
+      "hi": "जल्दी पैसे भेजें",
+      "ur": "جلدی پیسے بھیجیں"
+     },
+     {
+      "en": "Give only through official funds and report it to 1930",
+      "hi": "सिर्फ़ आधिकारिक कोष से दें और 1930 पर शिकायत करें",
+      "ur": "صرف سرکاری فنڈ سے دیں اور 1930 پر شکایت کریں"
+     },
+     {
+      "en": "Share it with everyone",
+      "hi": "सबको आगे भेजें",
+      "ur": "سب کو آگے بھیجیں"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "en": "Fake appeals spread after every disaster; give through official channels.",
+     "hi": "हर आपदा के बाद नक़ली अपीलें फैलती हैं; आधिकारिक माध्यम से ही दें।",
+     "ur": "ہر آفت کے بعد جعلی اپیلیں پھیلتی ہیں؛ سرکاری ذرائع سے ہی دیں۔"
+    }
+   },
+   {
+    "q": {
+     "en": "Where should important documents be kept for a flood?",
+     "hi": "बाढ़ के लिए ज़रूरी काग़ज़ात कहाँ रखने चाहिए?",
+     "ur": "سیلاب کے لیے ضروری کاغذات کہاں رکھنے چاہئیں؟"
+    },
+    "options": [
+     {
+      "en": "On the floor",
+      "hi": "फ़र्श पर",
+      "ur": "فرش پر"
+     },
+     {
+      "en": "In a waterproof bag, up high, with copies on your phone",
+      "hi": "वाटरप्रूफ़ थैले में, ऊँचाई पर, फ़ोन में कॉपी के साथ",
+      "ur": "واٹر پروف تھیلے میں، اونچائی پر، فون میں کاپی کے ساتھ"
+     },
+     {
+      "en": "In the car",
+      "hi": "गाड़ी में",
+      "ur": "گاڑی میں"
+     }
+    ],
+    "answer": 1,
+    "why": {
+     "en": "Keep originals dry and up high, and copies on DigiLocker or your phone.",
+     "hi": "मूल काग़ज़ात सूखे और ऊँचाई पर रखें, और कॉपी डिजिलॉकर या फ़ोन में।",
+     "ur": "اصل کاغذات خشک اور اونچائی پر رکھیں، اور کاپی ڈیجی لاکر یا فون میں۔"
+    }
+   }
+  ]
+ },
+ "quiz_topics": {
+  "earthquake": {
+   "en": "Earthquakes and tsunamis",
+   "hi": "भूकंप और सुनामी",
+   "ur": "زلزلے اور سونامی"
+  },
+  "weather": {
+   "en": "Weather dangers",
+   "hi": "मौसम के ख़तरे",
+   "ur": "موسم کے خطرات"
+  },
+  "prepare": {
+   "en": "Being prepared",
+   "hi": "तैयार रहना",
+   "ur": "تیار رہنا"
+  }
+ },
+ "kit": [
+  {
+   "en": "Drinking water: 3-4 litres per person per day, for 3 days",
+   "hi": "पीने का पानी: हर व्यक्ति रोज़ 3-4 लीटर, 3 दिन के लिए",
+   "ur": "پینے کا پانی: ہر شخص روزانہ 3-4 لیٹر، 3 دن کے لیے"
+  },
+  {
+   "en": "Dry food that keeps: chana, biscuits, dates, ready-to-eat packs",
+   "hi": "न ख़राब होने वाला सूखा खाना: चना, बिस्कुट, खजूर, तैयार भोजन",
+   "ur": "نہ خراب ہونے والا خشک کھانا: چنا، بسکٹ، کھجور، تیار کھانا"
+  },
+  {
+   "en": "Torch with spare batteries",
+   "hi": "टॉर्च और अतिरिक्त बैटरी",
+   "ur": "ٹارچ اور اضافی بیٹری"
+  },
+  {
+   "en": "Battery or wind-up radio",
+   "hi": "बैटरी या चाबी वाला रेडियो",
+   "ur": "بیٹری یا چابی والا ریڈیو"
+  },
+  {
+   "en": "First aid kit",
+   "hi": "प्राथमिक उपचार किट",
+   "ur": "ابتدائی طبی امداد کٹ"
+  },
+  {
+   "en": "Medicines for 7 days and prescriptions",
+   "hi": "7 दिन की दवाइयाँ और पर्चे",
+   "ur": "7 دن کی دوائیں اور نسخے"
+  },
+  {
+   "en": "Documents (Aadhaar, ration card, bank, insurance) in a waterproof bag",
+   "hi": "काग़ज़ात (आधार, राशन कार्ड, बैंक, बीमा) वाटरप्रूफ़ थैले में",
+   "ur": "کاغذات (آدھار، راشن کارڈ، بینک، بیمہ) واٹر پروف تھیلے میں"
+  },
+  {
+   "en": "Some cash in small notes",
+   "hi": "कुछ नक़द, छोटे नोट",
+   "ur": "کچھ نقد، چھوٹے نوٹ"
+  },
+  {
+   "en": "Phone charger and a charged power bank",
+   "hi": "फ़ोन चार्जर और चार्ज पावर बैंक",
+   "ur": "فون چارجر اور چارج پاور بینک"
+  },
+  {
+   "en": "Whistle to call for help",
+   "hi": "मदद बुलाने के लिए सीटी",
+   "ur": "مدد بلانے کے لیے سیٹی"
+  },
+  {
+   "en": "Masks (N95) and soap or sanitiser",
+   "hi": "मास्क (N95) और साबुन या सैनिटाइज़र",
+   "ur": "ماسک (N95) اور صابن یا سینیٹائزر"
+  },
+  {
+   "en": "A change of clothes and a blanket",
+   "hi": "एक जोड़ी कपड़े और कंबल",
+   "ur": "ایک جوڑی کپڑے اور کمبل"
+  },
+  {
+   "en": "Knife, rope and strong tape",
+   "hi": "चाकू, रस्सी और मज़बूत टेप",
+   "ur": "چاقو، رسی اور مضبوط ٹیپ"
+  },
+  {
+   "en": "Things for babies, elderly people or anyone with a disability",
+   "hi": "शिशुओं, बुज़ुर्गों या दिव्यांगजनों के लिए सामान",
+   "ur": "شیر خوار بچوں، بزرگوں یا معذور افراد کے لیے سامان"
+  },
+  {
+   "en": "Food and a leash for pets",
+   "hi": "पालतू जानवरों के लिए खाना और पट्टा",
+   "ur": "پالتو جانوروں کے لیے کھانا اور پٹا"
+  },
+  {
+   "en": "Water purification tablets or chlorine",
+   "hi": "पानी साफ़ करने की गोलियाँ या क्लोरीन",
+   "ur": "پانی صاف کرنے کی گولیاں یا کلورین"
+  }
+ ],
+ "donate": [
+  {
+   "en": "Give through official funds (PM's National Relief Fund, your state's Chief Minister's Relief Fund) or registered organisations you know.",
+   "hi": "आधिकारिक कोष (प्रधानमंत्री राष्ट्रीय राहत कोष, अपने राज्य का मुख्यमंत्री राहत कोष) या जानी-पहचानी पंजीकृत संस्थाओं से दें।",
+   "ur": "سرکاری فنڈ (وزیر اعظم قومی امدادی فنڈ، اپنی ریاست کا وزیر اعلیٰ امدادی فنڈ) یا جانی پہچانی رجسٹرڈ تنظیموں کے ذریعے دیں۔"
+  },
+  {
+   "en": "Check the organisation's registration and 80G certificate; ask for a receipt.",
+   "hi": "संस्था का पंजीकरण और 80G प्रमाणपत्र जाँचें; रसीद माँगें।",
+   "ur": "تنظیم کی رجسٹریشن اور 80G سرٹیفکیٹ چیک کریں؛ رسید مانگیں۔"
+  },
+  {
+   "en": "Money helps most. Send goods only when a relief camp asks for specific items; old clothes often go to waste.",
+   "hi": "पैसा सबसे ज़्यादा मदद करता है। सामान तभी भेजें जब राहत शिविर ख़ास चीज़ें माँगे; पुराने कपड़े अक्सर बेकार जाते हैं।",
+   "ur": "پیسہ سب سے زیادہ مدد کرتا ہے۔ سامان تبھی بھیجیں جب امدادی کیمپ خاص چیزیں مانگے؛ پرانے کپڑے اکثر ضائع ہوتے ہیں۔"
+  },
+  {
+   "en": "Never pay by a UPI link or QR code sent by a stranger, even if it uses a government logo.",
+   "hi": "किसी अनजान के भेजे UPI लिंक या QR कोड से कभी भुगतान न करें, भले उसमें सरकारी लोगो हो।",
+   "ur": "کسی انجان کے بھیجے UPI لنک یا QR کوڈ سے کبھی ادائیگی نہ کریں، چاہے اس میں سرکاری لوگو ہو۔"
+  }
+ ],
+ "volunteer": [
+  {
+   "en": "Join Aapda Mitra (NDMA's trained community volunteers) through your district disaster management authority.",
+   "hi": "अपने ज़िला आपदा प्रबंधन प्राधिकरण के ज़रिए आपदा मित्र (NDMA के प्रशिक्षित सामुदायिक स्वयंसेवक) से जुड़ें।",
+   "ur": "اپنے ضلعی آفات انتظامیہ کے ذریعے آپدا متر (NDMA کے تربیت یافتہ کمیونٹی رضاکار) سے جڑیں۔"
+  },
+  {
+   "en": "Learn first aid and CPR with the Indian Red Cross or St John Ambulance.",
+   "hi": "भारतीय रेड क्रॉस या सेंट जॉन एम्बुलेंस से प्राथमिक उपचार और CPR सीखें।",
+   "ur": "انڈین ریڈ کراس یا سینٹ جان ایمبولینس سے ابتدائی طبی امداد اور CPR سیکھیں۔"
+  },
+  {
+   "en": "Students can help through NSS, NCC, Scouts and Guides, and MY Bharat.",
+   "hi": "छात्र NSS, NCC, स्काउट्स और गाइड्स, और माय भारत से मदद कर सकते हैं।",
+   "ur": "طلبہ NSS، NCC، اسکاؤٹس اور گائیڈز، اور مائی بھارت کے ذریعے مدد کر سکتے ہیں۔"
+  },
+  {
+   "en": "Do not travel into a disaster area on your own: register with the district control room (1077) so rescuers are not slowed down.",
+   "hi": "अकेले आपदा क्षेत्र में न जाएँ: ज़िला नियंत्रण कक्ष (1077) में नाम दर्ज कराएँ ताकि बचाव दल धीमे न हों।",
+   "ur": "اکیلے آفت زدہ علاقے میں نہ جائیں: ضلعی کنٹرول روم (1077) میں نام درج کرائیں تاکہ امدادی ٹیمیں سست نہ ہوں۔"
+  }
+ ],
+ "scams": [
+  {
+   "en": "Fake donation pages and UPI QR codes appear within hours of a disaster.",
+   "hi": "आपदा के कुछ ही घंटों में नक़ली दान पेज और UPI QR कोड आ जाते हैं।",
+   "ur": "آفت کے چند گھنٹوں میں جعلی عطیات کے صفحات اور UPI QR کوڈ آ جاتے ہیں۔"
+  },
+  {
+   "en": "Callers pretending to be from NDRF, the police or a hospital ask for money to 'release' a relative. Hang up and call 112.",
+   "hi": "NDRF, पुलिस या अस्पताल का बनकर कॉल करने वाले रिश्तेदार को 'छुड़ाने' के लिए पैसे माँगते हैं। फ़ोन काटें और 112 पर कॉल करें।",
+   "ur": "NDRF، پولیس یا اسپتال کا بن کر کال کرنے والے رشتہ دار کو 'چھڑانے' کے لیے پیسے مانگتے ہیں۔ فون کاٹیں اور 112 پر کال کریں۔"
+  },
+  {
+   "en": "Old videos are shared as new disasters; check the official source (IMD, NCS, NDMA) before forwarding.",
+   "hi": "पुराने वीडियो नई आपदा बताकर फैलाए जाते हैं; आगे भेजने से पहले आधिकारिक स्रोत (IMD, NCS, NDMA) देखें।",
+   "ur": "پرانی ویڈیوز نئی آفت بتا کر پھیلائی جاتی ہیں؛ آگے بھیجنے سے پہلے سرکاری ذریعہ (IMD، NCS، NDMA) دیکھیں۔"
+  },
+  {
+   "en": "Report any scam on 1930 or cybercrime.gov.in.",
+   "hi": "किसी भी घोटाले की शिकायत 1930 या cybercrime.gov.in पर करें।",
+   "ur": "کسی بھی دھوکے کی شکایت 1930 یا cybercrime.gov.in پر کریں۔"
+  }
+ ]
+}

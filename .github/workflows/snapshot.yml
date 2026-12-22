@@ -1,0 +1,36 @@
+# Saves a daily snapshot of the live hazard lists into data/snapshot/, so AapdaRadar still shows the latest
+# saved data (labelled) if a source is down, and builds a daily history for trends. Free on public repos.
+name: Daily data snapshot
+
+on:
+  schedule:
+    - cron: "17 1 * * *"   # 01:17 UTC = 06:47 IST every day
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/snapshot.py
+      - name: Commit the snapshot
+        run: |
+          git config user.name "AapdaRadar bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/snapshot/latest.json.gz data/snapshot/daily.csv
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Daily data snapshot $(date -u +%F) [skip ci]"
+          git push

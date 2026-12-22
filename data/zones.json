@@ -1,0 +1,784 @@
+{
+ "code": "IS 1893 (Part 1): 2016",
+ "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1496241",
+ "note": {
+  "en": "Zones follow IS 1893 (Part 1): 2016, the code in force. A 2025 revision with a new Zone VI for the Himalaya was withdrawn by BIS on 3 March 2026. The town is the nearest one on the official BIS list; for a building, ask a structural engineer or your local authority.",
+  "hi": "ज़ोन IS 1893 (भाग 1): 2016 के अनुसार हैं, जो लागू कोड है। हिमालय के लिए नए ज़ोन VI वाला 2025 का संशोधन BIS ने 3 मार्च 2026 को वापस ले लिया। शहर आधिकारिक BIS सूची का सबसे पास का शहर है; किसी इमारत के लिए स्ट्रक्चरल इंजीनियर या स्थानीय प्राधिकरण से पूछें।",
+  "ur": "زون IS 1893 (حصہ 1): 2016 کے مطابق ہیں، جو نافذ کوڈ ہے۔ ہمالیہ کے لیے نئے زون VI والی 2025 کی ترمیم BIS نے 3 مارچ 2026 کو واپس لے لی۔ شہر سرکاری BIS فہرست کا سب سے قریبی شہر ہے؛ کسی عمارت کے لیے اسٹرکچرل انجینئر یا مقامی اتھارٹی سے پوچھیں۔"
+ },
+ "zones": {
+  "II": {
+   "factor": 0.1,
+   "msk": "VI or less",
+   "en": "Low damage risk",
+   "hi": "कम नुक़सान का ख़तरा",
+   "ur": "کم نقصان کا خطرہ"
+  },
+  "III": {
+   "factor": 0.16,
+   "msk": "VII",
+   "en": "Moderate damage risk",
+   "hi": "मध्यम नुक़सान का ख़तरा",
+   "ur": "درمیانہ نقصان کا خطرہ"
+  },
+  "IV": {
+   "factor": 0.24,
+   "msk": "VIII",
+   "en": "High damage risk",
+   "hi": "ज़्यादा नुक़सान का ख़तरा",
+   "ur": "زیادہ نقصان کا خطرہ"
+  },
+  "V": {
+   "factor": 0.36,
+   "msk": "IX and above",
+   "en": "Very high damage risk",
+   "hi": "बहुत ज़्यादा नुक़सान का ख़तरा",
+   "ur": "بہت زیادہ نقصان کا خطرہ"
+  }
+ },
+ "regions": {
+  "V": {
+   "en": "All of northeast India, parts of Jammu and Kashmir, Himachal Pradesh and Uttarakhand, the Rann of Kutch in Gujarat, part of north Bihar, and the Andaman and Nicobar Islands.",
+   "hi": "पूरा पूर्वोत्तर भारत, जम्मू-कश्मीर, हिमाचल प्रदेश और उत्तराखंड के हिस्से, गुजरात का कच्छ का रण, उत्तर बिहार का हिस्सा, और अंडमान-निकोबार द्वीप समूह।",
+   "ur": "پورا شمال مشرقی ہندوستان، جموں و کشمیر، ہماچل پردیش اور اتراکھنڈ کے حصے، گجرات کا رن آف کچھ، شمالی بہار کا حصہ، اور انڈمان نکوبار جزائر۔"
+  },
+  "IV": {
+   "en": "The rest of Jammu and Kashmir and Himachal Pradesh, Delhi, Sikkim, northern parts of Uttar Pradesh, Bihar and West Bengal, parts of Gujarat, small parts of coastal Maharashtra, and parts of Rajasthan.",
+   "hi": "बाक़ी जम्मू-कश्मीर और हिमाचल प्रदेश, दिल्ली, सिक्किम, उत्तर प्रदेश, बिहार और पश्चिम बंगाल के उत्तरी हिस्से, गुजरात के हिस्से, तटीय महाराष्ट्र के छोटे हिस्से, और राजस्थान के हिस्से।",
+   "ur": "باقی جموں و کشمیر اور ہماچل پردیش، دہلی، سکم، اتر پردیش، بہار اور مغربی بنگال کے شمالی حصے، گجرات کے حصے، ساحلی مہاراشٹر کے چھوٹے حصے، اور راجستھان کے حصے۔"
+  },
+  "III": {
+   "en": "Kerala, Goa, Lakshadweep, the rest of Uttar Pradesh, Gujarat and West Bengal, and parts of Punjab, Rajasthan, Madhya Pradesh, Bihar, Jharkhand, Chhattisgarh, Maharashtra, Odisha, Andhra Pradesh, Tamil Nadu and Karnataka.",
+   "hi": "केरल, गोवा, लक्षद्वीप, बाक़ी उत्तर प्रदेश, गुजरात और पश्चिम बंगाल, और पंजाब, राजस्थान, मध्य प्रदेश, बिहार, झारखंड, छत्तीसगढ़, महाराष्ट्र, ओडिशा, आंध्र प्रदेश, तमिलनाडु और कर्नाटक के हिस्से।",
+   "ur": "کیرالہ، گوا، لکشدیپ، باقی اتر پردیش، گجرات اور مغربی بنگال، اور پنجاب، راجستھان، مدھیہ پردیش، بہار، جھارکھنڈ، چھتیس گڑھ، مہاراشٹر، اڈیشہ، آندھرا پردیش، تمل ناڈو اور کرناٹک کے حصے۔"
+  },
+  "II": {
+   "en": "All remaining parts of the country.",
+   "hi": "देश के बाक़ी सभी हिस्से।",
+   "ur": "ملک کے باقی تمام حصے۔"
+  }
+ },
+ "towns": [
+  {
+   "town": "Agra",
+   "state": "Uttar Pradesh",
+   "zone": "III",
+   "lat": 27.18,
+   "lon": 78.01
+  },
+  {
+   "town": "Ahmedabad",
+   "state": "Gujarat",
+   "zone": "III",
+   "lat": 23.03,
+   "lon": 72.58
+  },
+  {
+   "town": "Ajmer",
+   "state": "Rajasthan",
+   "zone": "II",
+   "lat": 26.45,
+   "lon": 74.64
+  },
+  {
+   "town": "Prayagraj (Allahabad)",
+   "state": "Uttar Pradesh",
+   "zone": "II",
+   "lat": 25.44,
+   "lon": 81.85
+  },
+  {
+   "town": "Almora",
+   "state": "Uttarakhand",
+   "zone": "IV",
+   "lat": 29.6,
+   "lon": 79.66
+  },
+  {
+   "town": "Ambala",
+   "state": "Haryana",
+   "zone": "IV",
+   "lat": 30.38,
+   "lon": 76.78
+  },
+  {
+   "town": "Amritsar",
+   "state": "Punjab",
+   "zone": "IV",
+   "lat": 31.63,
+   "lon": 74.87
+  },
+  {
+   "town": "Asansol",
+   "state": "West Bengal",
+   "zone": "III",
+   "lat": 23.68,
+   "lon": 86.98
+  },
+  {
+   "town": "Chhatrapati Sambhajinagar (Aurangabad)",
+   "state": "Maharashtra",
+   "zone": "II",
+   "lat": 19.88,
+   "lon": 75.34
+  },
+  {
+   "town": "Bahraich",
+   "state": "Uttar Pradesh",
+   "zone": "IV",
+   "lat": 27.57,
+   "lon": 81.6
+  },
+  {
+   "town": "Bengaluru",
+   "state": "Karnataka",
+   "zone": "II",
+   "lat": 12.97,
+   "lon": 77.59
+  },
+  {
+   "town": "Barauni",
+   "state": "Bihar",
+   "zone": "IV",
+   "lat": 25.47,
+   "lon": 85.98
+  },
+  {
+   "town": "Bareilly",
+   "state": "Uttar Pradesh",
+   "zone": "III",
+   "lat": 28.37,
+   "lon": 79.43
+  },
+  {
+   "town": "Belagavi (Belgaum)",
+   "state": "Karnataka",
+   "zone": "III",
+   "lat": 15.85,
+   "lon": 74.5
+  },
+  {
+   "town": "Bathinda",
+   "state": "Punjab",
+   "zone": "III",
+   "lat": 30.21,
+   "lon": 74.95
+  },
+  {
+   "town": "Bhilai",
+   "state": "Chhattisgarh",
+   "zone": "II",
+   "lat": 21.21,
+   "lon": 81.38
+  },
+  {
+   "town": "Bhopal",
+   "state": "Madhya Pradesh",
+   "zone": "II",
+   "lat": 23.26,
+   "lon": 77.41
+  },
+  {
+   "town": "Bhubaneswar",
+   "state": "Odisha",
+   "zone": "III",
+   "lat": 20.3,
+   "lon": 85.82
+  },
+  {
+   "town": "Bhuj",
+   "state": "Gujarat",
+   "zone": "V",
+   "lat": 23.25,
+   "lon": 69.67
+  },
+  {
+   "town": "Vijayapura (Bijapur)",
+   "state": "Karnataka",
+   "zone": "III",
+   "lat": 16.83,
+   "lon": 75.71
+  },
+  {
+   "town": "Bikaner",
+   "state": "Rajasthan",
+   "zone": "III",
+   "lat": 28.02,
+   "lon": 73.31
+  },
+  {
+   "town": "Bokaro",
+   "state": "Jharkhand",
+   "zone": "III",
+   "lat": 23.67,
+   "lon": 86.15
+  },
+  {
+   "town": "Bulandshahr",
+   "state": "Uttar Pradesh",
+   "zone": "IV",
+   "lat": 28.41,
+   "lon": 77.85
+  },
+  {
+   "town": "Bardhaman (Burdwan)",
+   "state": "West Bengal",
+   "zone": "III",
+   "lat": 23.23,
+   "lon": 87.86
+  },
+  {
+   "town": "Kozhikode (Calicut)",
+   "state": "Kerala",
+   "zone": "III",
+   "lat": 11.26,
+   "lon": 75.78
+  },
+  {
+   "town": "Chandigarh",
+   "state": "Chandigarh",
+   "zone": "IV",
+   "lat": 30.73,
+   "lon": 76.78
+  },
+  {
+   "town": "Chennai",
+   "state": "Tamil Nadu",
+   "zone": "III",
+   "lat": 13.08,
+   "lon": 80.27
+  },
+  {
+   "town": "Kanchipuram",
+   "state": "Tamil Nadu",
+   "zone": "III",
+   "lat": 12.83,
+   "lon": 79.7
+  },
+  {
+   "town": "Kanpur",
+   "state": "Uttar Pradesh",
+   "zone": "III",
+   "lat": 26.45,
+   "lon": 80.33
+  },
+  {
+   "town": "Karwar",
+   "state": "Karnataka",
+   "zone": "III",
+   "lat": 14.81,
+   "lon": 74.13
+  },
+  {
+   "town": "Kohima",
+   "state": "Nagaland",
+   "zone": "V",
+   "lat": 25.67,
+   "lon": 94.11
+  },
+  {
+   "town": "Kolkata",
+   "state": "West Bengal",
+   "zone": "III",
+   "lat": 22.57,
+   "lon": 88.36
+  },
+  {
+   "town": "Kota",
+   "state": "Rajasthan",
+   "zone": "II",
+   "lat": 25.18,
+   "lon": 75.83
+  },
+  {
+   "town": "Kurnool",
+   "state": "Andhra Pradesh",
+   "zone": "II",
+   "lat": 15.83,
+   "lon": 78.04
+  },
+  {
+   "town": "Lucknow",
+   "state": "Uttar Pradesh",
+   "zone": "III",
+   "lat": 26.85,
+   "lon": 80.95
+  },
+  {
+   "town": "Ludhiana",
+   "state": "Punjab",
+   "zone": "IV",
+   "lat": 30.9,
+   "lon": 75.86
+  },
+  {
+   "town": "Madurai",
+   "state": "Tamil Nadu",
+   "zone": "II",
+   "lat": 9.93,
+   "lon": 78.12
+  },
+  {
+   "town": "Mandi",
+   "state": "Himachal Pradesh",
+   "zone": "V",
+   "lat": 31.71,
+   "lon": 76.93
+  },
+  {
+   "town": "Mangaluru (Mangalore)",
+   "state": "Karnataka",
+   "zone": "III",
+   "lat": 12.91,
+   "lon": 74.86
+  },
+  {
+   "town": "Munger (Monghyr)",
+   "state": "Bihar",
+   "zone": "IV",
+   "lat": 25.38,
+   "lon": 86.47
+  },
+  {
+   "town": "Moradabad",
+   "state": "Uttar Pradesh",
+   "zone": "IV",
+   "lat": 28.84,
+   "lon": 78.77
+  },
+  {
+   "town": "Mumbai",
+   "state": "Maharashtra",
+   "zone": "III",
+   "lat": 19.08,
+   "lon": 72.88
+  },
+  {
+   "town": "Mysuru (Mysore)",
+   "state": "Karnataka",
+   "zone": "II",
+   "lat": 12.3,
+   "lon": 76.64
+  },
+  {
+   "town": "Nagpur",
+   "state": "Maharashtra",
+   "zone": "II",
+   "lat": 21.15,
+   "lon": 79.09
+  },
+  {
+   "town": "Nagarjuna Sagar",
+   "state": "Telangana",
+   "zone": "II",
+   "lat": 16.57,
+   "lon": 79.31
+  },
+  {
+   "town": "Nainital",
+   "state": "Uttarakhand",
+   "zone": "IV",
+   "lat": 29.39,
+   "lon": 79.45
+  },
+  {
+   "town": "Nashik",
+   "state": "Maharashtra",
+   "zone": "III",
+   "lat": 20.0,
+   "lon": 73.79
+  },
+  {
+   "town": "Nellore",
+   "state": "Andhra Pradesh",
+   "zone": "III",
+   "lat": 14.44,
+   "lon": 79.99
+  },
+  {
+   "town": "Dharashiv (Osmanabad)",
+   "state": "Maharashtra",
+   "zone": "III",
+   "lat": 18.18,
+   "lon": 76.04
+  },
+  {
+   "town": "Panaji (Panjim)",
+   "state": "Goa",
+   "zone": "III",
+   "lat": 15.49,
+   "lon": 73.83
+  },
+  {
+   "town": "Patiala",
+   "state": "Punjab",
+   "zone": "III",
+   "lat": 30.34,
+   "lon": 76.39
+  },
+  {
+   "town": "Patna",
+   "state": "Bihar",
+   "zone": "IV",
+   "lat": 25.59,
+   "lon": 85.14
+  },
+  {
+   "town": "Pilibhit",
+   "state": "Uttar Pradesh",
+   "zone": "IV",
+   "lat": 28.63,
+   "lon": 79.8
+  },
+  {
+   "town": "Darbhanga",
+   "state": "Bihar",
+   "zone": "V",
+   "lat": 26.15,
+   "lon": 85.9
+  },
+  {
+   "town": "Darjeeling",
+   "state": "West Bengal",
+   "zone": "IV",
+   "lat": 27.04,
+   "lon": 88.27
+  },
+  {
+   "town": "Dharwad",
+   "state": "Karnataka",
+   "zone": "III",
+   "lat": 15.46,
+   "lon": 75.01
+  },
+  {
+   "town": "Dehradun",
+   "state": "Uttarakhand",
+   "zone": "IV",
+   "lat": 30.32,
+   "lon": 78.03
+  },
+  {
+   "town": "Dharmapuri",
+   "state": "Tamil Nadu",
+   "zone": "III",
+   "lat": 12.13,
+   "lon": 78.16
+  },
+  {
+   "town": "Delhi",
+   "state": "Delhi",
+   "zone": "IV",
+   "lat": 28.61,
+   "lon": 77.21
+  },
+  {
+   "town": "Durgapur",
+   "state": "West Bengal",
+   "zone": "III",
+   "lat": 23.52,
+   "lon": 87.31
+  },
+  {
+   "town": "Gangtok",
+   "state": "Sikkim",
+   "zone": "IV",
+   "lat": 27.33,
+   "lon": 88.61
+  },
+  {
+   "town": "Guwahati",
+   "state": "Assam",
+   "zone": "V",
+   "lat": 26.14,
+   "lon": 91.74
+  },
+  {
+   "town": "Goa (Margao)",
+   "state": "Goa",
+   "zone": "III",
+   "lat": 15.27,
+   "lon": 73.96
+  },
+  {
+   "town": "Kalaburagi (Gulbarga)",
+   "state": "Karnataka",
+   "zone": "II",
+   "lat": 17.33,
+   "lon": 76.83
+  },
+  {
+   "town": "Gaya",
+   "state": "Bihar",
+   "zone": "III",
+   "lat": 24.79,
+   "lon": 85.0
+  },
+  {
+   "town": "Gorakhpur",
+   "state": "Uttar Pradesh",
+   "zone": "IV",
+   "lat": 26.76,
+   "lon": 83.37
+  },
+  {
+   "town": "Hyderabad",
+   "state": "Telangana",
+   "zone": "II",
+   "lat": 17.39,
+   "lon": 78.49
+  },
+  {
+   "town": "Imphal",
+   "state": "Manipur",
+   "zone": "V",
+   "lat": 24.82,
+   "lon": 93.94
+  },
+  {
+   "town": "Jabalpur",
+   "state": "Madhya Pradesh",
+   "zone": "III",
+   "lat": 23.18,
+   "lon": 79.99
+  },
+  {
+   "town": "Jaipur",
+   "state": "Rajasthan",
+   "zone": "II",
+   "lat": 26.91,
+   "lon": 75.79
+  },
+  {
+   "town": "Jamshedpur",
+   "state": "Jharkhand",
+   "zone": "II",
+   "lat": 22.8,
+   "lon": 86.2
+  },
+  {
+   "town": "Jhansi",
+   "state": "Uttar Pradesh",
+   "zone": "II",
+   "lat": 25.45,
+   "lon": 78.57
+  },
+  {
+   "town": "Jodhpur",
+   "state": "Rajasthan",
+   "zone": "II",
+   "lat": 26.24,
+   "lon": 73.02
+  },
+  {
+   "town": "Jorhat",
+   "state": "Assam",
+   "zone": "V",
+   "lat": 26.75,
+   "lon": 94.2
+  },
+  {
+   "town": "Kakrapar",
+   "state": "Gujarat",
+   "zone": "III",
+   "lat": 21.24,
+   "lon": 73.35
+  },
+  {
+   "town": "Kalpakkam",
+   "state": "Tamil Nadu",
+   "zone": "III",
+   "lat": 12.55,
+   "lon": 80.17
+  },
+  {
+   "town": "Puducherry",
+   "state": "Puducherry",
+   "zone": "II",
+   "lat": 11.94,
+   "lon": 79.81
+  },
+  {
+   "town": "Pune",
+   "state": "Maharashtra",
+   "zone": "III",
+   "lat": 18.52,
+   "lon": 73.86
+  },
+  {
+   "town": "Raipur",
+   "state": "Chhattisgarh",
+   "zone": "II",
+   "lat": 21.25,
+   "lon": 81.63
+  },
+  {
+   "town": "Rajkot",
+   "state": "Gujarat",
+   "zone": "III",
+   "lat": 22.3,
+   "lon": 70.8
+  },
+  {
+   "town": "Ranchi",
+   "state": "Jharkhand",
+   "zone": "II",
+   "lat": 23.34,
+   "lon": 85.31
+  },
+  {
+   "town": "Roorkee",
+   "state": "Uttarakhand",
+   "zone": "IV",
+   "lat": 29.85,
+   "lon": 77.89
+  },
+  {
+   "town": "Rourkela",
+   "state": "Odisha",
+   "zone": "II",
+   "lat": 22.26,
+   "lon": 84.85
+  },
+  {
+   "town": "Sadiya",
+   "state": "Assam",
+   "zone": "V",
+   "lat": 27.83,
+   "lon": 95.67
+  },
+  {
+   "town": "Salem",
+   "state": "Tamil Nadu",
+   "zone": "III",
+   "lat": 11.66,
+   "lon": 78.15
+  },
+  {
+   "town": "Shimla",
+   "state": "Himachal Pradesh",
+   "zone": "IV",
+   "lat": 31.1,
+   "lon": 77.17
+  },
+  {
+   "town": "Sironj",
+   "state": "Madhya Pradesh",
+   "zone": "II",
+   "lat": 24.1,
+   "lon": 77.69
+  },
+  {
+   "town": "Solapur",
+   "state": "Maharashtra",
+   "zone": "III",
+   "lat": 17.66,
+   "lon": 75.91
+  },
+  {
+   "town": "Srinagar",
+   "state": "Jammu and Kashmir",
+   "zone": "V",
+   "lat": 34.08,
+   "lon": 74.8
+  },
+  {
+   "town": "Surat",
+   "state": "Gujarat",
+   "zone": "III",
+   "lat": 21.17,
+   "lon": 72.83
+  },
+  {
+   "town": "Tarapur",
+   "state": "Maharashtra",
+   "zone": "III",
+   "lat": 19.86,
+   "lon": 72.68
+  },
+  {
+   "town": "Tezpur",
+   "state": "Assam",
+   "zone": "V",
+   "lat": 26.63,
+   "lon": 92.8
+  },
+  {
+   "town": "Thane",
+   "state": "Maharashtra",
+   "zone": "III",
+   "lat": 19.22,
+   "lon": 72.98
+  },
+  {
+   "town": "Thanjavur",
+   "state": "Tamil Nadu",
+   "zone": "II",
+   "lat": 10.79,
+   "lon": 79.14
+  },
+  {
+   "town": "Thiruvananthapuram",
+   "state": "Kerala",
+   "zone": "III",
+   "lat": 8.52,
+   "lon": 76.94
+  },
+  {
+   "town": "Tiruchirappalli",
+   "state": "Tamil Nadu",
+   "zone": "II",
+   "lat": 10.79,
+   "lon": 78.7
+  },
+  {
+   "town": "Tiruvannamalai",
+   "state": "Tamil Nadu",
+   "zone": "III",
+   "lat": 12.23,
+   "lon": 79.07
+  },
+  {
+   "town": "Udaipur",
+   "state": "Rajasthan",
+   "zone": "II",
+   "lat": 24.58,
+   "lon": 73.71
+  },
+  {
+   "town": "Vadodara",
+   "state": "Gujarat",
+   "zone": "III",
+   "lat": 22.31,
+   "lon": 73.18
+  },
+  {
+   "town": "Varanasi",
+   "state": "Uttar Pradesh",
+   "zone": "III",
+   "lat": 25.32,
+   "lon": 82.97
+  },
+  {
+   "town": "Vellore",
+   "state": "Tamil Nadu",
+   "zone": "III",
+   "lat": 12.92,
+   "lon": 79.13
+  },
+  {
+   "town": "Vijayawada",
+   "state": "Andhra Pradesh",
+   "zone": "III",
+   "lat": 16.51,
+   "lon": 80.65
+  },
+  {
+   "town": "Visakhapatnam",
+   "state": "Andhra Pradesh",
+   "zone": "II",
+   "lat": 17.69,
+   "lon": 83.22
+  }
+ ]
+}

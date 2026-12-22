@@ -1,0 +1,698 @@
+{
+ "helplines": [
+  {
+   "id": "112",
+   "number": "112",
+   "name": {
+    "en": "Emergency (police, fire, ambulance)",
+    "hi": "आपातकाल (पुलिस, दमकल, एम्बुलेंस)",
+    "ur": "ایمرجنسی (پولیس، فائر، ایمبولینس)"
+   },
+   "hours": "24x7"
+  },
+  {
+   "id": "1078",
+   "number": "1078",
+   "name": {
+    "en": "NDMA national disaster helpline (011-1078 from a mobile)",
+    "hi": "NDMA राष्ट्रीय आपदा हेल्पलाइन (मोबाइल से 011-1078)",
+    "ur": "NDMA قومی آفات ہیلپ لائن (موبائل سے 011-1078)"
+   },
+   "hours": "24x7"
+  },
+  {
+   "id": "1070",
+   "number": "1070",
+   "name": {
+    "en": "State disaster control room",
+    "hi": "राज्य आपदा नियंत्रण कक्ष",
+    "ur": "ریاستی آفات کنٹرول روم"
+   },
+   "hours": "24x7"
+  },
+  {
+   "id": "1077",
+   "number": "1077",
+   "name": {
+    "en": "District disaster control room (add your STD code if needed)",
+    "hi": "ज़िला आपदा नियंत्रण कक्ष (ज़रूरत हो तो STD कोड लगाएँ)",
+    "ur": "ضلعی آفات کنٹرول روم (ضرورت ہو تو STD کوڈ لگائیں)"
+   },
+   "hours": "24x7"
+  },
+  {
+   "id": "108",
+   "number": "108",
+   "name": {
+    "en": "Ambulance",
+    "hi": "एम्बुलेंस",
+    "ur": "ایمبولینس"
+   },
+   "hours": "24x7"
+  },
+  {
+   "id": "101",
+   "number": "101",
+   "name": {
+    "en": "Fire",
+    "hi": "दमकल",
+    "ur": "فائر بریگیڈ"
+   },
+   "hours": "24x7"
+  },
+  {
+   "id": "ndrf",
+   "number": "011-24363260",
+   "name": {
+    "en": "NDRF control room (also 9711077372)",
+    "hi": "NDRF नियंत्रण कक्ष (9711077372 भी)",
+    "ur": "NDRF کنٹرول روم (9711077372 بھی)"
+   },
+   "hours": "24x7"
+  },
+  {
+   "id": "14416",
+   "number": "14416",
+   "name": {
+    "en": "Tele-MANAS: free mental health support after a disaster",
+    "hi": "टेली-मानस: आपदा के बाद मुफ़्त मानसिक स्वास्थ्य सहायता",
+    "ur": "ٹیلی مانس: آفت کے بعد مفت ذہنی صحت مدد"
+   },
+   "hours": "24x7"
+  },
+  {
+   "id": "1930",
+   "number": "1930",
+   "name": {
+    "en": "Cyber fraud helpline (fake relief appeals)",
+    "hi": "साइबर धोखाधड़ी हेल्पलाइन (नक़ली राहत अपीलें)",
+    "ur": "سائبر دھوکا دہی ہیلپ لائن (جعلی امدادی اپیلیں)"
+   },
+   "hours": "24x7"
+  }
+ ],
+ "links": [
+  {
+   "id": "sachet",
+   "name": "SACHET (NDMA)",
+   "url": "https://sachet.ndma.gov.in",
+   "what": {
+    "en": "Official alerts for your location, also as an app",
+    "hi": "आपकी जगह के लिए आधिकारिक चेतावनियाँ, ऐप भी",
+    "ur": "آپ کی جگہ کے لیے سرکاری انتباہات، ایپ بھی"
+   }
+  },
+  {
+   "id": "ndma",
+   "name": "NDMA",
+   "url": "https://ndma.gov.in",
+   "what": {
+    "en": "National Disaster Management Authority: guidelines and do's and don'ts",
+    "hi": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण: दिशानिर्देश और क्या करें, क्या न करें",
+    "ur": "قومی ادارہ برائے آفات: رہنما اصول اور کیا کریں، کیا نہ کریں"
+   }
+  },
+  {
+   "id": "ndrf",
+   "name": "NDRF",
+   "url": "https://ndrf.gov.in",
+   "what": {
+    "en": "National Disaster Response Force",
+    "hi": "राष्ट्रीय आपदा मोचन बल",
+    "ur": "قومی آفات رسپانس فورس"
+   }
+  },
+  {
+   "id": "imd",
+   "name": "IMD Mausam",
+   "url": "https://mausam.imd.gov.in",
+   "what": {
+    "en": "Official weather, cyclone, heatwave and cold-wave warnings",
+    "hi": "आधिकारिक मौसम, चक्रवात, लू और शीतलहर चेतावनियाँ",
+    "ur": "سرکاری موسم، طوفان، لو اور سرد لہر کے انتباہات"
+   }
+  },
+  {
+   "id": "ncs",
+   "name": "National Center for Seismology",
+   "url": "https://seismo.gov.in",
+   "what": {
+    "en": "India's official earthquake reports",
+    "hi": "भारत की आधिकारिक भूकंप रिपोर्ट",
+    "ur": "ہندوستان کی سرکاری زلزلہ رپورٹس"
+   }
+  },
+  {
+   "id": "incois",
+   "name": "INCOIS tsunami warning",
+   "url": "https://incois.gov.in",
+   "what": {
+    "en": "Indian Tsunami Early Warning Centre",
+    "hi": "भारतीय सुनामी पूर्व चेतावनी केंद्र",
+    "ur": "ہندوستانی سونامی پیشگی وارننگ مرکز"
+   }
+  },
+  {
+   "id": "cwc",
+   "name": "CWC flood forecast",
+   "url": "https://ffs.india-water.gov.in",
+   "what": {
+    "en": "Central Water Commission river levels and flood forecasts",
+    "hi": "केंद्रीय जल आयोग: नदी जलस्तर और बाढ़ पूर्वानुमान",
+    "ur": "مرکزی آبی کمیشن: دریا کی سطح اور سیلاب کی پیشگوئی"
+   }
+  },
+  {
+   "id": "aapdamitra",
+   "name": "Aapda Mitra",
+   "url": "https://aapdamitra.ndma.gov.in",
+   "what": {
+    "en": "NDMA's trained community volunteers; join through your district",
+    "hi": "NDMA के प्रशिक्षित सामुदायिक स्वयंसेवक; अपने ज़िले से जुड़ें",
+    "ur": "NDMA کے تربیت یافتہ کمیونٹی رضاکار؛ اپنے ضلع سے جڑیں"
+   }
+  },
+  {
+   "id": "pmnrf",
+   "name": "PM's National Relief Fund",
+   "url": "https://pmnrf.gov.in",
+   "what": {
+    "en": "Official fund for disaster relief donations",
+    "hi": "आपदा राहत दान के लिए आधिकारिक कोष",
+    "ur": "آفات میں امدادی عطیات کے لیے سرکاری فنڈ"
+   }
+  },
+  {
+   "id": "redcross",
+   "name": "Indian Red Cross Society",
+   "url": "https://indianredcross.org",
+   "what": {
+    "en": "Relief, first aid training and blood",
+    "hi": "राहत, प्राथमिक उपचार प्रशिक्षण और रक्त",
+    "ur": "امداد، ابتدائی طبی امداد کی تربیت اور خون"
+   }
+  },
+  {
+   "id": "cybercrime",
+   "name": "cybercrime.gov.in",
+   "url": "https://cybercrime.gov.in",
+   "what": {
+    "en": "Report fake donation and relief scams",
+    "hi": "नक़ली दान और राहत घोटालों की शिकायत करें",
+    "ur": "جعلی عطیات اور امدادی دھوکوں کی شکایت کریں"
+   }
+  }
+ ],
+ "guides": [
+  {
+   "id": "earthquake",
+   "icon": "vibration",
+   "title": {
+    "en": "Earthquake",
+    "hi": "भूकंप",
+    "ur": "زلزلہ"
+   },
+   "before": [
+    {
+     "en": "Fix heavy furniture, cupboards and gas cylinders to the wall; keep heavy things low.",
+     "hi": "भारी फ़र्नीचर, अलमारी और गैस सिलेंडर दीवार से बाँधें; भारी चीज़ें नीचे रखें।",
+     "ur": "بھاری فرنیچر، الماریاں اور گیس سلنڈر دیوار سے باندھیں؛ بھاری چیزیں نیچے رکھیں۔"
+    },
+    {
+     "en": "Find the safe spots in every room: under a strong table, against an inside wall, away from glass.",
+     "hi": "हर कमरे में सुरक्षित जगह पहचानें: मज़बूत मेज़ के नीचे, अंदर की दीवार के पास, काँच से दूर।",
+     "ur": "ہر کمرے میں محفوظ جگہ پہچانیں: مضبوط میز کے نیچے، اندرونی دیوار کے پاس، شیشے سے دور۔"
+    },
+    {
+     "en": "Practise Drop, Cover and Hold On with your family and keep an emergency kit ready.",
+     "hi": "परिवार के साथ 'झुको, ढको और पकड़ो' का अभ्यास करें और आपातकालीन किट तैयार रखें।",
+     "ur": "خاندان کے ساتھ 'جھکو، ڈھکو اور پکڑو' کی مشق کریں اور ایمرجنسی کٹ تیار رکھیں۔"
+    },
+    {
+     "en": "Build or repair to the earthquake code (IS 1893 and IS 4326) using a qualified engineer.",
+     "hi": "योग्य इंजीनियर से भूकंप कोड (IS 1893 और IS 4326) के अनुसार बनवाएँ या मरम्मत कराएँ।",
+     "ur": "اہل انجینئر سے زلزلہ کوڈ (IS 1893 اور IS 4326) کے مطابق تعمیر یا مرمت کروائیں۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "Drop to your hands and knees, take cover under a strong table, and hold on until the shaking stops.",
+     "hi": "हाथों और घुटनों के बल झुकें, मज़बूत मेज़ के नीचे छिपें, और झटके रुकने तक पकड़े रहें।",
+     "ur": "ہاتھوں اور گھٹنوں کے بل جھکیں، مضبوط میز کے نیچے چھپیں، اور جھٹکے رکنے تک پکڑے رہیں۔"
+    },
+    {
+     "en": "Stay inside until it stops; do not run out through falling debris or use lifts.",
+     "hi": "रुकने तक अंदर रहें; गिरते मलबे के बीच बाहर न भागें, लिफ़्ट का इस्तेमाल न करें।",
+     "ur": "رکنے تک اندر رہیں؛ گرتے ملبے کے بیچ باہر نہ بھاگیں، لفٹ استعمال نہ کریں۔"
+    },
+    {
+     "en": "If outside, move to an open place away from buildings, trees, walls and power lines.",
+     "hi": "बाहर हों तो इमारतों, पेड़ों, दीवारों और बिजली के तारों से दूर खुली जगह जाएँ।",
+     "ur": "باہر ہوں تو عمارتوں، درختوں، دیواروں اور بجلی کی تاروں سے دور کھلی جگہ جائیں۔"
+    },
+    {
+     "en": "If driving, stop away from bridges and flyovers and stay in the vehicle.",
+     "hi": "गाड़ी चला रहे हों तो पुल और फ़्लाईओवर से दूर रुकें और गाड़ी में रहें।",
+     "ur": "گاڑی چلا رہے ہوں تو پل اور فلائی اوور سے دور رکیں اور گاڑی میں رہیں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "Expect aftershocks. Leave damaged buildings carefully by the stairs.",
+     "hi": "बाद के झटकों के लिए तैयार रहें। क्षतिग्रस्त इमारत से सीढ़ियों से सावधानी से निकलें।",
+     "ur": "بعد کے جھٹکوں کے لیے تیار رہیں۔ متاثرہ عمارت سے سیڑھیوں سے احتیاط سے نکلیں۔"
+    },
+    {
+     "en": "Check for gas leaks: no flames or switches; open windows and shut the cylinder valve.",
+     "hi": "गैस रिसाव जाँचें: आग या स्विच नहीं; खिड़कियाँ खोलें और सिलेंडर का वाल्व बंद करें।",
+     "ur": "گیس رساؤ دیکھیں: آگ یا سوئچ نہیں؛ کھڑکیاں کھولیں اور سلنڈر کا والو بند کریں۔"
+    },
+    {
+     "en": "Help the injured, but do not move anyone badly hurt unless they are in danger. Call 112.",
+     "hi": "घायलों की मदद करें, पर गंभीर घायल को तभी हिलाएँ जब ख़तरा हो। 112 पर कॉल करें।",
+     "ur": "زخمیوں کی مدد کریں، لیکن شدید زخمی کو تبھی ہلائیں جب خطرہ ہو۔ 112 پر کال کریں۔"
+    },
+    {
+     "en": "If trapped, tap on a pipe or wall and use a whistle; shout only as a last resort to save energy and avoid dust.",
+     "hi": "फँसे हों तो पाइप या दीवार पर ठोकें और सीटी बजाएँ; धूल और थकान से बचने के लिए चिल्लाना आख़िरी उपाय रखें।",
+     "ur": "پھنسے ہوں تو پائپ یا دیوار پر ٹھوکیں اور سیٹی بجائیں؛ دھول اور تھکان سے بچنے کے لیے چیخنا آخری حل رکھیں۔"
+    }
+   ]
+  },
+  {
+   "id": "tsunami",
+   "icon": "tsunami",
+   "title": {
+    "en": "Tsunami",
+    "hi": "सुनामी",
+    "ur": "سونامی"
+   },
+   "before": [
+    {
+     "en": "Know if your home, school or work is in a low coastal area and the way to high ground.",
+     "hi": "जानें कि आपका घर, स्कूल या दफ़्तर निचले तटीय इलाक़े में है या नहीं, और ऊँची जगह का रास्ता।",
+     "ur": "جانیں کہ آپ کا گھر، اسکول یا دفتر نشیبی ساحلی علاقے میں ہے یا نہیں، اور اونچی جگہ کا راستہ۔"
+    },
+    {
+     "en": "Follow INCOIS and your district's warnings; a USGS 'tsunami' flag is not a warning.",
+     "hi": "INCOIS और अपने ज़िले की चेतावनी मानें; USGS का 'tsunami' निशान चेतावनी नहीं है।",
+     "ur": "INCOIS اور اپنے ضلع کی وارننگ مانیں؛ USGS کا 'tsunami' نشان وارننگ نہیں ہے۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "Natural warnings: strong or long shaking near the coast, a roar, or the sea pulling back. Move to high ground at once.",
+     "hi": "प्राकृतिक संकेत: तट के पास तेज़ या लंबे झटके, गर्जना, या समुद्र का पीछे हटना। तुरंत ऊँची जगह जाएँ।",
+     "ur": "قدرتی نشانیاں: ساحل کے پاس تیز یا لمبے جھٹکے، گرج، یا سمندر کا پیچھے ہٹنا۔ فوراً اونچی جگہ جائیں۔"
+    },
+    {
+     "en": "Go on foot if you can, inland or to the upper floors of a strong concrete building.",
+     "hi": "हो सके तो पैदल, अंदर की ओर या मज़बूत पक्की इमारत की ऊपरी मंज़िलों पर जाएँ।",
+     "ur": "ہو سکے تو پیدل، اندر کی طرف یا مضبوط پکی عمارت کی اوپری منزلوں پر جائیں۔"
+    },
+    {
+     "en": "Do not go to the beach to watch; waves can keep coming for hours.",
+     "hi": "देखने के लिए किनारे न जाएँ; लहरें घंटों आती रह सकती हैं।",
+     "ur": "دیکھنے کے لیے ساحل نہ جائیں؛ لہریں گھنٹوں آتی رہ سکتی ہیں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "Wait for the official all-clear before going back.",
+     "hi": "वापस जाने से पहले आधिकारिक 'सब ठीक' की प्रतीक्षा करें।",
+     "ur": "واپس جانے سے پہلے سرکاری 'سب ٹھیک' کا انتظار کریں۔"
+    },
+    {
+     "en": "Stay away from damaged buildings, flood water and fallen wires.",
+     "hi": "क्षतिग्रस्त इमारतों, बाढ़ के पानी और गिरे तारों से दूर रहें।",
+     "ur": "متاثرہ عمارتوں، سیلابی پانی اور گری تاروں سے دور رہیں۔"
+    }
+   ]
+  },
+  {
+   "id": "cyclone",
+   "icon": "cyclone",
+   "title": {
+    "en": "Cyclone",
+    "hi": "चक्रवात",
+    "ur": "سمندری طوفان"
+   },
+   "before": [
+    {
+     "en": "Follow IMD and SACHET warnings; know your nearest cyclone shelter and the evacuation route.",
+     "hi": "IMD और SACHET की चेतावनी मानें; पास का चक्रवात आश्रय और निकासी का रास्ता जानें।",
+     "ur": "IMD اور SACHET کی وارننگ مانیں؛ قریبی طوفان پناہ گاہ اور انخلا کا راستہ جانیں۔"
+    },
+    {
+     "en": "Secure loose roof sheets and objects; keep drinking water, dry food, medicines and documents ready.",
+     "hi": "ढीली छत की चादरें और चीज़ें बाँधें; पीने का पानी, सूखा खाना, दवाइयाँ और काग़ज़ात तैयार रखें।",
+     "ur": "ڈھیلی چھت کی چادریں اور چیزیں باندھیں؛ پینے کا پانی، خشک کھانا، دوائیں اور کاغذات تیار رکھیں۔"
+    },
+    {
+     "en": "Fishers: do not go to sea once a warning is out; bring boats to safety.",
+     "hi": "मछुआरे: चेतावनी आने के बाद समुद्र में न जाएँ; नावें सुरक्षित जगह लाएँ।",
+     "ur": "ماہی گیر: وارننگ کے بعد سمندر میں نہ جائیں؛ کشتیاں محفوظ جگہ لائیں۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "Stay indoors away from windows; if told to evacuate, go early.",
+     "hi": "खिड़कियों से दूर घर के अंदर रहें; निकलने को कहा जाए तो जल्दी निकलें।",
+     "ur": "کھڑکیوں سے دور گھر کے اندر رہیں؛ نکلنے کو کہا جائے تو جلدی نکلیں۔"
+    },
+    {
+     "en": "The calm 'eye' is not the end: the wind returns from the other side.",
+     "hi": "शांत 'आँख' अंत नहीं है: हवा दूसरी ओर से फिर आती है।",
+     "ur": "پرسکون 'آنکھ' اختتام نہیں: ہوا دوسری طرف سے پھر آتی ہے۔"
+    },
+    {
+     "en": "Switch off the mains and gas if water enters.",
+     "hi": "पानी आए तो मेन स्विच और गैस बंद करें।",
+     "ur": "پانی آئے تو مین سوئچ اور گیس بند کریں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "Avoid fallen power lines, damaged trees and flooded roads.",
+     "hi": "गिरे बिजली के तारों, टूटे पेड़ों और डूबी सड़कों से बचें।",
+     "ur": "گری بجلی کی تاروں، ٹوٹے درختوں اور ڈوبی سڑکوں سے بچیں۔"
+    },
+    {
+     "en": "Drink boiled or chlorinated water; report damage to the district control room (1077).",
+     "hi": "उबला या क्लोरीन वाला पानी पिएँ; नुक़सान की सूचना ज़िला नियंत्रण कक्ष (1077) को दें।",
+     "ur": "ابلا یا کلورین والا پانی پئیں؛ نقصان کی اطلاع ضلعی کنٹرول روم (1077) کو دیں۔"
+    }
+   ]
+  },
+  {
+   "id": "flood",
+   "icon": "flood",
+   "title": {
+    "en": "Flood",
+    "hi": "बाढ़",
+    "ur": "سیلاب"
+   },
+   "before": [
+    {
+     "en": "Know your area's flood history and the nearest high ground or relief camp.",
+     "hi": "अपने इलाक़े में बाढ़ का इतिहास और सबसे पास की ऊँची जगह या राहत शिविर जानें।",
+     "ur": "اپنے علاقے میں سیلاب کی تاریخ اور قریبی اونچی جگہ یا امدادی کیمپ جانیں۔"
+    },
+    {
+     "en": "Keep documents and medicines in a waterproof bag; raise electric points and valuables.",
+     "hi": "काग़ज़ात और दवाइयाँ वाटरप्रूफ़ थैले में रखें; बिजली के पॉइंट और क़ीमती सामान ऊँचा रखें।",
+     "ur": "کاغذات اور دوائیں واٹر پروف تھیلے میں رکھیں؛ بجلی کے پوائنٹ اور قیمتی سامان اونچا رکھیں۔"
+    },
+    {
+     "en": "Watch CWC river forecasts and IMD rain warnings in the monsoon.",
+     "hi": "मानसून में CWC नदी पूर्वानुमान और IMD बारिश चेतावनी देखें।",
+     "ur": "مانسون میں CWC دریا کی پیشگوئی اور IMD بارش کی وارننگ دیکھیں۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "Move to higher ground early; do not wait for water to reach the house.",
+     "hi": "जल्दी ऊँची जगह जाएँ; पानी घर तक आने का इंतज़ार न करें।",
+     "ur": "جلدی اونچی جگہ جائیں؛ پانی گھر تک آنے کا انتظار نہ کریں۔"
+    },
+    {
+     "en": "Never walk or drive through flowing water: 15 cm can knock you down, 60 cm can float a car.",
+     "hi": "बहते पानी में कभी न चलें या गाड़ी न चलाएँ: 15 सेमी आपको गिरा सकता है, 60 सेमी कार बहा सकता है।",
+     "ur": "بہتے پانی میں کبھی نہ چلیں یا گاڑی نہ چلائیں: 15 سینٹی میٹر آپ کو گرا سکتا ہے، 60 سینٹی میٹر کار بہا سکتا ہے۔"
+    },
+    {
+     "en": "Switch off electricity at the mains; keep away from wires.",
+     "hi": "मेन से बिजली बंद करें; तारों से दूर रहें।",
+     "ur": "مین سے بجلی بند کریں؛ تاروں سے دور رہیں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "Return only when officials say it is safe; watch for snakes and weak floors.",
+     "hi": "अधिकारी कहें तभी लौटें; साँपों और कमज़ोर फ़र्श से सावधान रहें।",
+     "ur": "حکام کہیں تبھی لوٹیں؛ سانپوں اور کمزور فرش سے ہوشیار رہیں۔"
+    },
+    {
+     "en": "Drink only boiled or treated water and throw away food that touched flood water.",
+     "hi": "सिर्फ़ उबला या साफ़ किया पानी पिएँ और बाढ़ के पानी से छुआ खाना फेंक दें।",
+     "ur": "صرف ابلا یا صاف کیا پانی پئیں اور سیلابی پانی سے چھوا کھانا پھینک دیں۔"
+    },
+    {
+     "en": "Watch for fever, diarrhoea and leptospirosis; see a doctor early.",
+     "hi": "बुख़ार, दस्त और लेप्टोस्पायरोसिस पर ध्यान दें; जल्दी डॉक्टर को दिखाएँ।",
+     "ur": "بخار، دست اور لیپٹوسپائروسس پر دھیان دیں؛ جلدی ڈاکٹر کو دکھائیں۔"
+    }
+   ]
+  },
+  {
+   "id": "landslide",
+   "icon": "landslide",
+   "title": {
+    "en": "Landslide",
+    "hi": "भूस्खलन",
+    "ur": "لینڈ سلائیڈ"
+   },
+   "before": [
+    {
+     "en": "In the hills, watch for new cracks in walls or ground, tilting trees and poles, and muddy springs.",
+     "hi": "पहाड़ों में दीवार या ज़मीन में नई दरारें, झुकते पेड़-खंभे और मटमैले झरनों पर ध्यान दें।",
+     "ur": "پہاڑوں میں دیوار یا زمین میں نئی دراڑیں، جھکتے درخت و کھمبے اور گدلے چشموں پر دھیان دیں۔"
+    },
+    {
+     "en": "Avoid building on steep slopes, near drainage channels or cut hillsides.",
+     "hi": "खड़ी ढलानों, नालों के पास या कटी पहाड़ी पर निर्माण से बचें।",
+     "ur": "کھڑی ڈھلوانوں، نالوں کے پاس یا کٹی پہاڑی پر تعمیر سے بچیں۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "Move away from the path of the slide, across the slope, not downhill.",
+     "hi": "खिसकते मलबे के रास्ते से हटें, ढलान के आर-पार, नीचे की ओर नहीं।",
+     "ur": "کھسکتے ملبے کے راستے سے ہٹیں، ڈھلوان کے آر پار، نیچے کی طرف نہیں۔"
+    },
+    {
+     "en": "During heavy rain avoid travelling on hill roads and stay away from rivers and streams.",
+     "hi": "भारी बारिश में पहाड़ी सड़कों पर यात्रा न करें और नदी-नालों से दूर रहें।",
+     "ur": "تیز بارش میں پہاڑی سڑکوں پر سفر نہ کریں اور دریا و نالوں سے دور رہیں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "Stay away from the slide area: more can follow. Report blocked roads and trapped people to 112.",
+     "hi": "भूस्खलन वाली जगह से दूर रहें: और खिसक सकता है। रुकी सड़कें और फँसे लोगों की सूचना 112 पर दें।",
+     "ur": "لینڈ سلائیڈ والی جگہ سے دور رہیں: مزید کھسک سکتا ہے۔ بند سڑکوں اور پھنسے لوگوں کی اطلاع 112 پر دیں۔"
+    }
+   ]
+  },
+  {
+   "id": "heatwave",
+   "icon": "sunny",
+   "title": {
+    "en": "Heatwave",
+    "hi": "लू",
+    "ur": "لو"
+   },
+   "before": [
+    {
+     "en": "Follow IMD heat warnings; plan outdoor work for early morning or evening.",
+     "hi": "IMD लू चेतावनी मानें; बाहर का काम सुबह जल्दी या शाम को रखें।",
+     "ur": "IMD لو کی وارننگ مانیں؛ باہر کا کام صبح سویرے یا شام کو رکھیں۔"
+    },
+    {
+     "en": "Keep homes cool with shades, wet curtains and cross-ventilation; check on elderly neighbours.",
+     "hi": "छाँव, गीले पर्दों और हवा के आर-पार बहाव से घर ठंडा रखें; बुज़ुर्ग पड़ोसियों का हाल पूछें।",
+     "ur": "سایہ، گیلے پردوں اور ہوا کی آمد و رفت سے گھر ٹھنڈا رکھیں؛ بزرگ پڑوسیوں کا حال پوچھیں۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "Drink water often even if not thirsty; use ORS, lassi, nimbu pani or buttermilk.",
+     "hi": "प्यास न हो तब भी बार-बार पानी पिएँ; ORS, लस्सी, नींबू पानी या छाछ लें।",
+     "ur": "پیاس نہ ہو تب بھی بار بار پانی پئیں؛ ORS، لسی، لیموں پانی یا چھاچھ لیں۔"
+    },
+    {
+     "en": "Stay out of the sun from noon to 3 pm; wear light, loose cotton clothes and cover your head.",
+     "hi": "दोपहर 12 से 3 बजे तक धूप से बचें; हल्के, ढीले सूती कपड़े पहनें और सिर ढकें।",
+     "ur": "دوپہر 12 سے 3 بجے تک دھوپ سے بچیں؛ ہلکے، ڈھیلے سوتی کپڑے پہنیں اور سر ڈھکیں۔"
+    },
+    {
+     "en": "Never leave children or pets in a parked vehicle.",
+     "hi": "बच्चों या पालतू जानवरों को खड़ी गाड़ी में कभी न छोड़ें।",
+     "ur": "بچوں یا پالتو جانوروں کو کھڑی گاڑی میں کبھی نہ چھوڑیں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "Heat stroke signs: hot dry skin, confusion, fainting. Cool the person with water and fanning and call 108.",
+     "hi": "लू लगने के लक्षण: गर्म सूखी त्वचा, उलझन, बेहोशी। पानी और पंखे से ठंडा करें और 108 पर कॉल करें।",
+     "ur": "لو لگنے کی علامات: گرم خشک جلد، الجھن، بے ہوشی۔ پانی اور پنکھے سے ٹھنڈا کریں اور 108 پر کال کریں۔"
+    }
+   ]
+  },
+  {
+   "id": "coldwave",
+   "icon": "ac_unit",
+   "title": {
+    "en": "Cold wave and fog",
+    "hi": "शीतलहर और कोहरा",
+    "ur": "سرد لہر اور دھند"
+   },
+   "before": [
+    {
+     "en": "Keep warm clothes, blankets and a safe heat source; check on elderly people and babies.",
+     "hi": "गर्म कपड़े, कंबल और सुरक्षित गर्मी का साधन रखें; बुज़ुर्गों और शिशुओं का ध्यान रखें।",
+     "ur": "گرم کپڑے، کمبل اور محفوظ حرارت کا ذریعہ رکھیں؛ بزرگوں اور شیر خوار بچوں کا دھیان رکھیں۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "Never burn coal, wood or a stove in a closed room: carbon monoxide kills in sleep.",
+     "hi": "बंद कमरे में कोयला, लकड़ी या अँगीठी कभी न जलाएँ: कार्बन मोनोऑक्साइड नींद में जान ले लेती है।",
+     "ur": "بند کمرے میں کوئلہ، لکڑی یا انگیٹھی کبھی نہ جلائیں: کاربن مونو آکسائیڈ نیند میں جان لے لیتی ہے۔"
+    },
+    {
+     "en": "In dense fog drive slowly with low beams and fog lights, and keep a safe distance.",
+     "hi": "घने कोहरे में धीरे, लो बीम और फ़ॉग लाइट के साथ चलाएँ, और सुरक्षित दूरी रखें।",
+     "ur": "گہری دھند میں آہستہ، لو بیم اور فوگ لائٹ کے ساتھ چلائیں، اور محفوظ فاصلہ رکھیں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "Shivering, slurred speech or numb fingers can mean hypothermia or frostbite: warm slowly and see a doctor.",
+     "hi": "कँपकँपी, लड़खड़ाती बोली या सुन्न उँगलियाँ हाइपोथर्मिया या शीतदंश हो सकती हैं: धीरे गर्म करें और डॉक्टर को दिखाएँ।",
+     "ur": "کپکپی، لڑکھڑاتی بولی یا سن انگلیاں ہائپوتھرمیا یا فراسٹ بائٹ ہو سکتی ہیں: آہستہ گرم کریں اور ڈاکٹر کو دکھائیں۔"
+    }
+   ]
+  },
+  {
+   "id": "lightning",
+   "icon": "thunderstorm",
+   "title": {
+    "en": "Thunderstorm and lightning",
+    "hi": "आँधी-तूफ़ान और बिजली",
+    "ur": "آندھی طوفان اور بجلی"
+   },
+   "before": [
+    {
+     "en": "Use the Damini app (IMD) for lightning alerts near you.",
+     "hi": "पास में बिजली गिरने की चेतावनी के लिए दामिनी ऐप (IMD) इस्तेमाल करें।",
+     "ur": "قریب بجلی گرنے کی وارننگ کے لیے دامنی ایپ (IMD) استعمال کریں۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "When thunder roars, go indoors. Stay away from trees, poles, open fields and water.",
+     "hi": "गरज सुनते ही अंदर जाएँ। पेड़ों, खंभों, खुले खेतों और पानी से दूर रहें।",
+     "ur": "گرج سنتے ہی اندر جائیں۔ درختوں، کھمبوں، کھلے کھیتوں اور پانی سے دور رہیں۔"
+    },
+    {
+     "en": "Caught in the open: crouch low on the balls of your feet, head down, feet together. Do not lie flat.",
+     "hi": "खुले में फँसे हों: पंजों के बल नीचे बैठें, सिर झुकाएँ, पैर साथ रखें। लेटें नहीं।",
+     "ur": "کھلے میں پھنسے ہوں: پنجوں کے بل نیچے بیٹھیں، سر جھکائیں، پاؤں ساتھ رکھیں۔ لیٹیں نہیں۔"
+    },
+    {
+     "en": "Unplug electrical items; avoid using wired phones and taking a bath.",
+     "hi": "बिजली के उपकरण प्लग से निकालें; तार वाले फ़ोन और नहाने से बचें।",
+     "ur": "بجلی کے آلات پلگ سے نکالیں؛ تار والے فون اور نہانے سے بچیں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "A person struck by lightning carries no charge: start CPR if needed and call 108.",
+     "hi": "बिजली गिरने से घायल व्यक्ति में करंट नहीं रहता: ज़रूरत हो तो CPR दें और 108 पर कॉल करें।",
+     "ur": "بجلی گرنے سے زخمی شخص میں کرنٹ نہیں رہتا: ضرورت ہو تو CPR دیں اور 108 پر کال کریں۔"
+    }
+   ]
+  },
+  {
+   "id": "wildfire",
+   "icon": "local_fire_department",
+   "title": {
+    "en": "Forest fire",
+    "hi": "जंगल की आग",
+    "ur": "جنگل کی آگ"
+   },
+   "before": [
+    {
+     "en": "Never leave a fire burning in or near a forest; report smoke early to the forest department or 112.",
+     "hi": "जंगल में या पास आग जलती न छोड़ें; धुआँ दिखे तो जल्दी वन विभाग या 112 को बताएँ।",
+     "ur": "جنگل میں یا پاس آگ جلتی نہ چھوڑیں؛ دھواں دکھے تو جلدی محکمہ جنگلات یا 112 کو بتائیں۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "Move away across the wind and downhill from the fire; cover your nose and mouth with a wet cloth.",
+     "hi": "हवा की दिशा के आर-पार और आग से नीचे की ओर हटें; नाक-मुँह गीले कपड़े से ढकें।",
+     "ur": "ہوا کی سمت کے آر پار اور آگ سے نیچے کی طرف ہٹیں؛ ناک اور منہ گیلے کپڑے سے ڈھکیں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "Smoke harms lungs: people with asthma or heart disease should stay indoors.",
+     "hi": "धुआँ फेफड़ों को नुक़सान पहुँचाता है: दमा या दिल के मरीज़ अंदर रहें।",
+     "ur": "دھواں پھیپھڑوں کو نقصان پہنچاتا ہے: دمہ یا دل کے مریض اندر رہیں۔"
+    }
+   ]
+  },
+  {
+   "id": "air",
+   "icon": "air",
+   "title": {
+    "en": "Bad air",
+    "hi": "ख़राब हवा",
+    "ur": "خراب ہوا"
+   },
+   "before": [
+    {
+     "en": "Check the AQI before going out; a well-fitted N95 mask helps on poor days.",
+     "hi": "बाहर निकलने से पहले AQI देखें; ख़राब दिनों में ठीक से लगा N95 मास्क मदद करता है।",
+     "ur": "باہر نکلنے سے پہلے AQI دیکھیں؛ خراب دنوں میں ٹھیک سے لگا N95 ماسک مدد کرتا ہے۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "On 'poor' days and worse, avoid exercise outdoors, keep windows shut at peak hours, and avoid burning waste.",
+     "hi": "'ख़राब' या उससे बुरे दिनों में बाहर व्यायाम न करें, भीड़ के समय खिड़कियाँ बंद रखें, और कूड़ा न जलाएँ।",
+     "ur": "'خراب' یا اس سے بدتر دنوں میں باہر ورزش نہ کریں، زیادہ آلودگی کے وقت کھڑکیاں بند رکھیں، اور کوڑا نہ جلائیں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "Children, elderly people and those with asthma or heart disease are at most risk: see a doctor for breathlessness.",
+     "hi": "बच्चे, बुज़ुर्ग और दमा या दिल के मरीज़ सबसे ज़्यादा जोखिम में: साँस फूलने पर डॉक्टर को दिखाएँ।",
+     "ur": "بچے، بزرگ اور دمہ یا دل کے مریض سب سے زیادہ خطرے میں: سانس پھولنے پر ڈاکٹر کو دکھائیں۔"
+    }
+   ]
+  },
+  {
+   "id": "drought",
+   "icon": "water_drop",
+   "title": {
+    "en": "Drought",
+    "hi": "सूखा",
+    "ur": "خشک سالی"
+   },
+   "before": [
+    {
+     "en": "Harvest rainwater, fix leaks, and reuse water from washing for plants.",
+     "hi": "बारिश का पानी जमा करें, रिसाव ठीक करें, और धुलाई का पानी पौधों में दोबारा इस्तेमाल करें।",
+     "ur": "بارش کا پانی جمع کریں، رساؤ ٹھیک کریں، اور دھلائی کا پانی پودوں میں دوبارہ استعمال کریں۔"
+    }
+   ],
+   "during": [
+    {
+     "en": "Farmers: ask the Krishi Vigyan Kendra about drought-tolerant crops and crop insurance (PMFBY).",
+     "hi": "किसान: सूखा सहने वाली फ़सलों और फ़सल बीमा (PMFBY) के बारे में कृषि विज्ञान केंद्र से पूछें।",
+     "ur": "کسان: خشک سالی برداشت کرنے والی فصلوں اور فصل بیمہ (PMFBY) کے بارے میں کرشی وگیان کیندر سے پوچھیں۔"
+    }
+   ],
+   "after": [
+    {
+     "en": "Store drinking water safely and keep animals in shade with water.",
+     "hi": "पीने का पानी सुरक्षित रखें और जानवरों को पानी के साथ छाँव में रखें।",
+     "ur": "پینے کا پانی محفوظ رکھیں اور جانوروں کو پانی کے ساتھ سائے میں رکھیں۔"
+    }
+   ]
+  }
+ ]
+}
