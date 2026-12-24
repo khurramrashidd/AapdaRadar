@@ -39,7 +39,7 @@ and always keeps a red **112** button pinned to the top. Sign-in with Google is 
   week's weather, heat, air and river outlook.
 - **Near me:** save up to 10 places (home, school, work, family); for each, nearby quakes, alerts, seismic zone and weather risks.
 - **Heat, air and rivers:** 7-day forecast with IMD heatwave and cold-wave levels (against the 10-year normal for that place and
-  day), IMD heavy-rain levels, wind, CPCB AQI from PM2.5/PM10, and a GloFAS river-flow outlook compared with the same season in
+  day), IMD heavy-rain levels, wind, CPCB AQI from PM2.5/PM10, and a GEOGLOWS river-flow outlook compared with the same season in
   the last 10 years.
 - **Tsunami watch:** large shallow undersea quakes flagged by how likely they could cause a tsunami, with INCOIS links and
   the coastal guide.
@@ -91,10 +91,14 @@ All keyless and free. Every page shows which source answered and how old the dat
 | GDACS | Cyclones, floods, droughts, volcanoes, wildfires | Free use with credit to GDACS (EC JRC / UN OCHA) |
 | NASA EONET v3 | Wildfires, storms, volcanoes, floods | Public domain (NASA) |
 | NDMA SACHET (CAP RSS) | Official Indian alerts by state | Government of India public feed |
-| Open-Meteo (geocoding, forecast, ERA5 archive, air quality, GloFAS flood) | Weather, normals, AQI, river flow | CC BY 4.0 |
+| MET Norway Locationforecast 2.0 | 7-day forecast | CC BY 4.0; commercial use allowed |
+| NASA POWER | Past weather for the 10-year normals | Open NASA data |
+| NASA GEOS-CF v2 | Air quality forecast (PM2.5, PM10) | Open NASA research data |
+| GEOGLOWS ECMWF Streamflow Service v2 | River flow forecast and history | CC BY 4.0 |
+| GeoNames (bundled in `data/places_*.json.gz`) | Place search | CC BY 4.0 |
 | DataMeet India maps (via udit-001/india-maps-data) | State and district outlines (India's official boundary) | ODbL / CC BY 2.5 IN |
 | BIS IS 1893 (Part 1): 2016, PIB release 1496241 | Seismic zones of 103 towns | Government of India |
-| OpenStreetMap | Map tiles | ODbL |
+| OpenStreetMap | Map tiles; Nominatim search for small places ([usage policy](https://operations.osmfoundation.org/policies/nominatim/): one request a second for the whole app, cached, no auto-complete; `NOMINATIM_OFF=1` switches it off) | ODbL |
 
 **About the NCS page:** NCS publishes no public API, so AapdaRadar reads its public table. If NCS changes the page, the app keeps
 working with USGS and EMSC and shows NCS as unavailable.
@@ -117,7 +121,7 @@ when that town is far away.
 | Heat and cold waves | IMD criteria (departure from normal and absolute thresholds for plains, coast and hills) |
 | Rain | IMD: heavy 64.5 mm, very heavy 115.6 mm, extremely heavy 204.5 mm in 24 hours |
 | Air | CPCB National AQI sub-indices for PM2.5 and PM10 (24-hour averages) |
-| Rivers | GloFAS discharge compared with the same season's percentiles over the past 10 years |
+| Rivers | GEOGLOWS discharge compared with the same season's percentiles over the past 10 years |
 
 ## Daily snapshot (GitHub Action)
 
@@ -179,7 +183,7 @@ mcp_server.py           MCP server launcher
 aapdaradar/
   __init__.py           name, version, links, brand
   config.py             settings from environment or Streamlit secrets
-  sources.py            USGS, EMSC, NCS, GDACS, EONET, SACHET, Open-Meteo clients (cached, with stale fallback)
+  sources.py            USGS, EMSC, NCS, GDACS, EONET, SACHET, weather and place clients (cached, with stale fallback)
   snapshot.py           saved snapshot and daily history
   seismo.py             energy, intensity, DBSCAN hot zones, Isolation Forest, b-value, aftershocks, tsunami flag
   hazards.py            heat, cold, rain, wind, AQI and river levels
@@ -254,7 +258,7 @@ Tests: `pytest -q`, lint: `ruff check .`
 ## Credits
 
 Built by [Khurram Rashid](https://www.linkedin.com/in/khurramrashidd) for Ibtidaa Tech. Earthquake data: USGS, EMSC (CC BY 4.0) and
-NCS (Ministry of Earth Sciences). Alerts: GDACS, NASA EONET, NDMA SACHET. Weather, air and rivers: Open-Meteo (CC BY 4.0), with ERA5
-(Copernicus), CAMS and GloFAS data. Maps: DataMeet, OpenStreetMap contributors. Fonts: Noto (SIL Open Font License).
+NCS (Ministry of Earth Sciences). Alerts: GDACS, NASA EONET, NDMA SACHET. Weather: MET Norway (CC BY 4.0) and
+NASA POWER. Air: NASA GEOS-CF. Rivers: GEOGLOWS ECMWF Streamflow Service (CC BY 4.0). Places: GeoNames (CC BY 4.0). Maps: DataMeet, OpenStreetMap contributors. Fonts: Noto (SIL Open Font License).
 
 © 2026 Ibtidaa Tech · [ibtidaatech.com](https://ibtidaatech.com) · ibtidaatech@gmail.com

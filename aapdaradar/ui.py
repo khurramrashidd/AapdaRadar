@@ -519,7 +519,7 @@ def place_label(p: dict) -> str:
 
 
 def place_picker(key: str, india_only: bool = False, default: dict | None = None, show_save: bool = True) -> dict | None:
-    """Search a village, town or district (Open-Meteo, from GeoNames), or type 'lat, lon', or pick a saved place.
+    """Search a village, town or district (GeoNames, then OpenStreetMap), or type 'lat, lon', or pick a saved place.
     Returns {"name", "lat", "lon", "state", "district"} or None. The choice is kept for the session."""
     ss = st.session_state
     chosen = ss.get(f"{key}_place") or default

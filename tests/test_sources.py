@@ -131,11 +131,12 @@ def test_offline_events_come_from_snapshot():
     assert sources.sachet()["stale"]
 
 
-def test_open_meteo_clients(online):
+def test_open_meteo_clients(online, monkeypatch):
     geo = {"results": [{"name": "Panvel", "latitude": 18.99, "longitude": 73.11, "country_code": "IN", "admin1": "Maharashtra", "admin2": "Raigad"}]}
     fc = {"elevation": 20, "daily": {"time": ["2026-12-22"], "temperature_2m_max": [31.0]}}
     tr = transport({"geocoding-api": (200, geo), "api.open-meteo.com/v1/forecast": (200, fc), "archive-api": (200, {"daily": {}}),
                     "air-quality-api": (200, {"hourly": {}}), "flood-api": (200, {"daily": {}})})
+    monkeypatch.setenv("OPEN_METEO_API_KEY", "paid")  # the paid plan; the free sources are tested in test_opendata.py
     hits = sources.geocode("Panvel", transport=tr)
     assert hits[0]["admin2"] == "Raigad" and sources.geocode("P", transport=tr) == []
     assert sources.forecast(18.99, 73.11, transport=tr)["elevation"] == 20

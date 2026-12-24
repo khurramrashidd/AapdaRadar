@@ -1,5 +1,5 @@
 """Printable PDFs and images with Ibtidaa Tech branding: situation report, family emergency plan, and shareable alert
-cards (PDF, and PNG for WhatsApp via PyMuPDF). fpdf2 with HarfBuzz shaping and Noto fonts, so Hindi and right-to-left
+cards (PDF, and PNG for WhatsApp via PDFium). fpdf2 with HarfBuzz shaping and Noto fonts, so Hindi and right-to-left
 Urdu print correctly."""
 
 from __future__ import annotations
@@ -8,7 +8,7 @@ from datetime import date
 
 from fpdf import FPDF
 
-from . import APP_FULL, APP_URL, ASSETS, COMPANY, FONTS
+from . import APP_FULL, APP_URL, ASSETS, COMPANY, FONTS, pdfium
 
 NAVY = (15, 71, 132)
 AMBER = (242, 169, 59)
@@ -210,12 +210,8 @@ def alert_card(kind: str, headline: str, lines: list[str], level: str | None, fo
 
 
 def to_png(pdf_bytes: bytes, width_px: int = 1200) -> bytes | None:
-    """First page of a PDF as PNG (PyMuPDF). None if PyMuPDF is missing."""
+    """First page of a PDF as PNG (PDFium). None if PDFium is missing."""
     try:
-        import pymupdf
+        return pdfium.first_page_png(pdf_bytes, width_px)
     except ImportError:
         return None
-    doc = pymupdf.open(stream=pdf_bytes, filetype="pdf")
-    page = doc[0]
-    zoom = width_px / page.rect.width
-    return page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), alpha=False).tobytes("png")

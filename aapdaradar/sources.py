@@ -4,7 +4,7 @@
   Seismology (its public "recent earthquakes" page; there is no official API, so it may break)
 - Disaster alerts: GDACS (UN and European Commission: earthquakes, tropical cyclones, floods, volcanoes, droughts,
   wildfires), NASA EONET natural events, and NDMA SACHET (India's official CAP alert feed)
-- Places, weather, past weather, air quality and river discharge (GloFAS): Open-Meteo
+- Forecast: MET Norway. Past weather: NASA POWER. Air quality: NASA GEOS-CF. Rivers: GEOGLOWS. Places: GeoNames, OpenStreetMap
 
 Every record is a plain dict so it can be cached, saved in a snapshot and turned into a table. When a source fails
 the last good answer is reused, then the daily snapshot in data/snapshot/ (written by the GitHub Action)."""
@@ -22,8 +22,8 @@ from html.parser import HTMLParser
 
 import httpx
 
-from . import config, geo, snapshot
-from .net import ServiceError, client
+from . import config, geo, opendata, snapshot
+from .net import USER_AGENT, ServiceError, client
 
 USGS_QUERY = "https://earthquake.usgs.gov/fdsnws/event/1/query"
 USGS_FEED = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/{level}_{window}.geojson"
@@ -41,7 +41,8 @@ FLOOD = "https://flood-api.open-meteo.com/v1/flood"
 
 DATA_TIMEOUT = httpx.Timeout(25.0, connect=10.0)
 SOURCE_NAMES = {"usgs": "USGS", "emsc": "EMSC", "ncs": "NCS India", "gdacs": "GDACS", "eonet": "NASA EONET",
-                "sachet": "NDMA SACHET", "open-meteo": "Open-Meteo", "snapshot": "Saved snapshot", "sample": "Sample data"}
+                "sachet": "NDMA SACHET", "metno": "MET Norway", "nasa-power": "NASA POWER", "geos-cf": "NASA GEOS-CF",
+                "geoglows": "GEOGLOWS", "geonames": "GeoNames", "snapshot": "Saved snapshot", "sample": "Sample data"}
 
 
 class Fetch(dict):
@@ -116,6 +117,16 @@ def _get(url: str, params: dict | None = None, transport=None) -> httpx.Response
     if r.status_code >= 400:
         raise ServiceError(f"HTTP {r.status_code}", r.status_code)
     return r
+
+
+def _place_data(url: str, params: dict, transport=None) -> dict:
+    """Weather, air, rivers and places, from sources that allow commercial use (see opendata.py)."""
+    if config.net_offline():
+        raise ServiceError("live data switched off (offline mode)")
+    try:
+        return opendata.get_json(url, params, agent=USER_AGENT, key=config.open_meteo_key(), transport=transport, nominatim=config.nominatim_on())
+    except httpx.HTTPError as exc:
+        raise ServiceError(str(exc)) from exc
 
 
 def _iso(dt: datetime) -> str:
@@ -504,7 +515,7 @@ def all_events(days: int = 30, transport=None) -> Fetch:
                   stale=a.get("stale") or b.get("stale"))
 
 
-# ------------------------------------------------------------------ places and weather (Open-Meteo)
+# ------------------------------------------------------------------ places and weather (MET Norway, NASA, GEOGLOWS, GeoNames)
 def geocode(name: str, count: int = 10, india_only: bool = False, transport=None) -> list[dict]:
     name = " ".join(name.split())[:80]
     if len(name) < 2:
@@ -514,15 +525,15 @@ def geocode(name: str, count: int = 10, india_only: bool = False, transport=None
         params["countryCode"] = "IN"
 
     def run():
-        r = _get(GEOCODE, params, transport)
+        data = _place_data(GEOCODE, params, transport)
         rows = []
-        for x in r.json().get("results") or []:
+        for x in data.get("results") or []:
             rows.append({"name": x.get("name", ""), "lat": float(x["latitude"]), "lon": float(x["longitude"]),
                          "country": x.get("country_code", ""), "admin1": x.get("admin1", ""), "admin2": x.get("admin2", ""),
                          "admin3": x.get("admin3", ""), "population": x.get("population"), "elevation": x.get("elevation"),
                          "kind": x.get("feature_code", "")})
         return rows
-    return cached(f"geo:{name.lower()}:{count}:{india_only}", 86400, run, "open-meteo")
+    return cached(f"geo:{name.lower()}:{count}:{india_only}", 86400, run, "geonames")
 
 
 def forecast(lat: float, lon: float, transport=None) -> dict:
@@ -533,19 +544,19 @@ def forecast(lat: float, lon: float, transport=None) -> dict:
               "current": "temperature_2m,relative_humidity_2m,apparent_temperature,wind_speed_10m,weather_code"}
 
     def run():
-        return _get(FORECAST, params, transport).json()
-    return cached(f"fc:{params['latitude']}:{params['longitude']}", 1800, run, "open-meteo")
+        return _place_data(FORECAST, params, transport)
+    return cached(f"fc:{params['latitude']}:{params['longitude']}", 1800, run, "metno")
 
 
 def normals(lat: float, lon: float, years: int = 10, transport=None) -> dict:
-    """Daily max and min temperature for the past `years` years (ERA5 reanalysis), for "departure from normal"."""
+    """Daily max and min temperature for the past `years` years (NASA POWER), for "departure from normal"."""
     end = datetime.now(UTC).date() - timedelta(days=6)
     params = {"latitude": round(lat, 2), "longitude": round(lon, 2), "start_date": str(end - timedelta(days=round(365.25 * years))),
               "end_date": str(end), "daily": "temperature_2m_max,temperature_2m_min", "timezone": "auto"}
 
     def run():
-        return _get(ARCHIVE, params, transport).json()
-    return cached(f"norm:{params['latitude']}:{params['longitude']}:{years}", 7 * 86400, run, "open-meteo")
+        return _place_data(ARCHIVE, params, transport)
+    return cached(f"norm:{params['latitude']}:{params['longitude']}:{years}", 7 * 86400, run, "nasa-power")
 
 
 def air(lat: float, lon: float, transport=None) -> dict:
@@ -553,19 +564,19 @@ def air(lat: float, lon: float, transport=None) -> dict:
               "forecast_days": 4, "timezone": "auto"}
 
     def run():
-        return _get(AIR, params, transport).json()
-    return cached(f"air:{params['latitude']}:{params['longitude']}", 1800, run, "open-meteo")
+        return _place_data(AIR, params, transport)
+    return cached(f"air:{params['latitude']}:{params['longitude']}", 1800, run, "geos-cf")
 
 
 def river(lat: float, lon: float, transport=None) -> dict:
-    """GloFAS river discharge near a place: 7 past and 30 forecast days, plus 10 years of history for "normal"."""
+    """GEOGLOWS river discharge near a place: a 15-day forecast, plus 10 years of history for "normal"."""
     la, lo = round(lat, 3), round(lon, 3)
 
     def run():
-        now = _get(FLOOD, {"latitude": la, "longitude": lo, "daily": "river_discharge", "past_days": 7, "forecast_days": 30},
-                   transport).json()
+        now = _place_data(FLOOD, {"latitude": la, "longitude": lo, "daily": "river_discharge", "forecast_days": 15},
+                          transport)
         end = datetime.now(UTC).date() - timedelta(days=8)
-        past = _get(FLOOD, {"latitude": la, "longitude": lo, "daily": "river_discharge", "start_date": str(end - timedelta(days=3652)),
-                            "end_date": str(end)}, transport).json()
+        past = _place_data(FLOOD, {"latitude": la, "longitude": lo, "daily": "river_discharge", "start_date": str(end - timedelta(days=3652)),
+                            "end_date": str(end)}, transport)
         return {"now": now, "past": past}
-    return cached(f"river:{la}:{lo}", 6 * 3600, run, "open-meteo")
+    return cached(f"river:{la}:{lo}", 6 * 3600, run, "geoglows")

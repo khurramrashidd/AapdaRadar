@@ -22,6 +22,16 @@ def get_secret(name: str, default: str = "") -> str:
     return value or default
 
 
+def open_meteo_key() -> str:
+    """Optional, only for a paid Open-Meteo plan. Without it the app uses MET Norway, NASA, GEOGLOWS and GeoNames."""
+    return get_secret("OPEN_METEO_API_KEY")
+
+
+def nominatim_on() -> bool:
+    """OpenStreetMap place search for small places. NOMINATIM_OFF=1 switches it off."""
+    return get_secret("NOMINATIM_OFF").lower() not in ("1", "true", "yes", "on")
+
+
 def _int(name: str, default: int) -> int:
     try:
         return int(get_secret(name, str(default)))

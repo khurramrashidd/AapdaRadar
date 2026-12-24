@@ -70,6 +70,6 @@ c2.download_button(t("download_csv"), buf.getvalue(), file_name="aapdaradar-quak
 gj = {"type": "FeatureCollection", "features": [{"type": "Feature", "geometry": {"type": "Point", "coordinates": [q["lon"], q["lat"], q["depth"]]},
                                                  "properties": {k: q[k] for k in ("time", "mag", "place", "state", "district", "url")}} for q in rows]}
 c3.download_button("GeoJSON", json.dumps(gj), file_name="aapdaradar-quakes.geojson", mime="application/geo+json", icon=":material/map:")
-st.caption(L("Share the map: copy this page's link. Data licences: USGS (public domain), EMSC (CC BY 4.0), GDACS, NASA EONET, NDMA SACHET (public), Open-Meteo (CC BY 4.0).",
-             "नक़्शा साझा करें: इस पेज का लिंक कॉपी करें। डेटा लाइसेंस: USGS (सार्वजनिक), EMSC (CC BY 4.0), GDACS, NASA EONET, NDMA सचेत (सार्वजनिक), Open-Meteo (CC BY 4.0)।",
-             "نقشہ شیئر کریں: اس صفحے کا لنک کاپی کریں۔ ڈیٹا لائسنس: USGS (عوامی)، EMSC (CC BY 4.0)، GDACS، NASA EONET، NDMA سچیت (عوامی)، Open-Meteo (CC BY 4.0)۔"))
+st.caption(L("Share the map: copy this page's link. Data licences: USGS (public domain), EMSC (CC BY 4.0), GDACS, NASA EONET, NDMA SACHET (public), MET Norway (CC BY 4.0), NASA POWER and GEOS-CF, GEOGLOWS (CC BY 4.0), GeoNames (CC BY 4.0), OpenStreetMap (ODbL).",
+             "नक़्शा साझा करें: इस पेज का लिंक कॉपी करें। डेटा लाइसेंस: USGS (सार्वजनिक), EMSC (CC BY 4.0), GDACS, NASA EONET, NDMA सचेत (सार्वजनिक), MET Norway (CC BY 4.0), NASA POWER and GEOS-CF, GEOGLOWS (CC BY 4.0), GeoNames (CC BY 4.0), OpenStreetMap (ODbL)।",
+             "نقشہ شیئر کریں: اس صفحے کا لنک کاپی کریں۔ ڈیٹا لائسنس: USGS (عوامی)، EMSC (CC BY 4.0)، GDACS، NASA EONET، NDMA سچیت (عوامی)، MET Norway (CC BY 4.0), NASA POWER and GEOS-CF, GEOGLOWS (CC BY 4.0), GeoNames (CC BY 4.0), OpenStreetMap (ODbL)۔"))

@@ -77,9 +77,9 @@ def weather_block(place: dict, key: str) -> dict:
             c.markdown(f'<div class="ar-day" style="--c:{col}"><div class="d">{d["date"][5:]}</div><div class="t">{d["tmax"]:.0f}° / {d["tmin"]:.0f}°</div>'
                        f'<div class="n">{ui.esc(lvl)}</div><div class="n">{ui.esc(norm)}</div>'
                        f'<div class="n">{(d["rain"] or 0):.0f} mm · {(d["gust"] or 0):.0f} km/h</div></div>', unsafe_allow_html=True)
-        st.caption(L("Heatwave and cold wave use IMD's rules, against this place's normal from 10 years of ERA5 data.",
-                     "लू और शीतलहर IMD के नियमों से, इस जगह के 10 साल के ERA5 डेटा से निकले सामान्य के मुक़ाबले।",
-                     "لو اور سرد لہر IMD کے اصولوں سے، اس جگہ کے 10 سال کے ERA5 ڈیٹا سے نکلے معمول کے مقابلے۔"))
+        st.caption(L("Heatwave and cold wave use IMD's rules, against this place's normal from 10 years of NASA POWER data. Today covers the hours still to come; gusts are estimated from the wind speed.",
+                     "लू और शीतलहर IMD के नियमों से, इस जगह के 10 साल के NASA POWER डेटा से निकले सामान्य के मुक़ाबले।",
+                     "لو اور سرد لہر IMD کے اصولوں سے، اس جگہ کے 10 سال کے NASA POWER ڈیٹا سے نکلے معمول کے مقابلے۔"))
     try:
         aq = hazards.aqi(sources.air(place["lat"], place["lon"]))
         out["air"] = aq
@@ -101,19 +101,19 @@ def weather_block(place: dict, key: str) -> dict:
             st.markdown("".join(f'<div class="ar-alert" style="--c:{hazards.AQI_COLORS[d["band"]]}"><h4><span class="lv">{d["aqi"]}</span>'
                                 f'{ui.esc(d["date"][5:])} · {ui.esc(band[d["band"]])}</h4><p>PM2.5 {d["pm2_5"]} · PM10 {d["pm10"]} µg/m³ · {d["main"]}</p></div>'
                                 for d in aq["days"][:4]), unsafe_allow_html=True)
-            st.caption(L("Estimated from model data (CAMS via Open-Meteo), not a CPCB station.", "मॉडल डेटा (Open-Meteo के ज़रिए CAMS) से अनुमान, CPCB स्टेशन नहीं।",
-                         "ماڈل ڈیٹا (Open-Meteo کے ذریعے CAMS) سے اندازہ، CPCB اسٹیشن نہیں۔"))
+            st.caption(L("Estimated from model data (NASA GEOS-CF), not a CPCB station.", "मॉडल डेटा (NASA GEOS-CF) से अनुमान, CPCB स्टेशन नहीं।",
+                         "ماڈل ڈیٹا (NASA GEOS-CF) سے اندازہ، CPCB اسٹیشن نہیں۔"))
         else:
             st.caption(t("no_events"))
     with c2:
-        st.markdown(f"**{L('River flow (GloFAS)', 'नदी का बहाव (GloFAS)', 'دریا کا بہاؤ (GloFAS)')}**")
+        st.markdown(f"**{L('River flow (GEOGLOWS)', 'नदी का बहाव (GEOGLOWS)', 'دریا کا بہاؤ (GEOGLOWS)')}**")
         if rv and rv["level"] != "none":
             st.line_chart({s["date"]: s["q"] for s in rv["series"]}, x_label=L("Day", "दिन", "دن"), y_label="m³/s", height=200)
             msg = {"normal": L("Within the usual range for this season.", "इस मौसम की सामान्य सीमा में।", "اس موسم کی معمول کی حد میں۔"),
                    "high": risk_text("river", "high"), "very_high": risk_text("river", "very_high"), "extreme": risk_text("river", "extreme")}[rv["level"]]
-            st.markdown(f"{msg} " + L(f"Peak in the next 30 days: {rv['peak']['q']:.0f} m³/s ({rv['peak']['date']}); seasonal median {rv['median']:.0f}.",
-                                      f"अगले 30 दिनों में शिखर: {rv['peak']['q']:.0f} m³/s ({rv['peak']['date']}); मौसमी माध्यिका {rv['median']:.0f}।",
-                                      f"اگلے 30 دنوں میں چوٹی: {rv['peak']['q']:.0f} m³/s ({rv['peak']['date']})؛ موسمی وسطانیہ {rv['median']:.0f}۔"))
+            st.markdown(f"{msg} " + L(f"Peak in the coming two weeks: {rv['peak']['q']:.0f} m³/s ({rv['peak']['date']}); seasonal median {rv['median']:.0f}.",
+                                      f"अगले दो हफ़्तों में शिखर: {rv['peak']['q']:.0f} m³/s ({rv['peak']['date']}); मौसमी माध्यिका {rv['median']:.0f}।",
+                                      f"اگلے دو ہفتوں میں چوٹی: {rv['peak']['q']:.0f} m³/s ({rv['peak']['date']})؛ موسمی وسطانیہ {rv['median']:.0f}۔"))
             st.caption(L("Model river discharge at the nearest modelled river; follow CWC and your district for flood warnings.",
                          "सबसे पास की मॉडल नदी का बहाव; बाढ़ चेतावनी के लिए CWC और अपने ज़िले को देखें।", "قریب ترین ماڈل دریا کا بہاؤ؛ سیلاب کی وارننگ کے لیے CWC اور اپنے ضلع کو دیکھیں۔"))
         else:

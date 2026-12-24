@@ -5,7 +5,7 @@ aftershock chances and safety guides for Claude Desktop, Claude Code, VS Code, C
     python mcp_server.py --http        # Streamable HTTP on http://127.0.0.1:8000/mcp
 
 Read-only: it fetches the same free public sources as the app (USGS, EMSC, NCS, GDACS, NASA EONET, NDMA SACHET,
-Open-Meteo) and stores nothing."""
+MET Norway, NASA, GEOGLOWS) and stores nothing."""
 
 from __future__ import annotations
 
@@ -142,7 +142,7 @@ def build_server(log_level: str = "INFO") -> MCPServer:
     @server.tool(annotations=LIVE)
     def place_risks(place: str | None = None, lat: float | None = None, lon: float | None = None) -> dict:
         """Next week's heatwave and cold wave (IMD criteria vs 10-year normal), heavy rain, wind, air quality (CPCB AQI from PM)
-        and river flood outlook (GloFAS vs 10 years) for a place."""
+        and river flood outlook (GEOGLOWS vs 10 years) for a place."""
         name, la, lo = _place(place, lat, lon)
         out: dict = {"place": name}
         try:
@@ -204,7 +204,7 @@ def build_server(log_level: str = "INFO") -> MCPServer:
                      description="What AapdaRadar is, its sources and the SDGs it serves")
     def about() -> str:
         return (f"# {APP_FULL}\n\nA free live disaster and earthquake radar for India by Ibtidaa Tech, from the whole country down "
-                "to a village. Sources: USGS, EMSC, NCS India, GDACS, NASA EONET, NDMA SACHET and Open-Meteo. It serves UN SDG 11 "
+                "to a village. Sources: USGS, EMSC, NCS India, GDACS, NASA EONET, NDMA SACHET and MET Norway, NASA, GEOGLOWS. It serves UN SDG 11 "
                 "(Sustainable Cities and Communities), SDG 13 (Climate Action) and SDG 3 (Good Health and Well-being).\n\n"
                 f"Source code: {REPO_URL}")
 

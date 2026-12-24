@@ -1,4 +1,4 @@
-"""Weather hazards for one place, from Open-Meteo data, using India's official yardsticks:
+"""Weather hazards for one place, from MET Norway, NASA and GEOGLOWS data, using India's official yardsticks:
 
 - Heatwave (IMD): considered when the day's maximum reaches 40 C in the plains, 37 C on the coast or 30 C in the hills;
   then a heatwave when it is 4.5-6.4 C above normal, severe when more than 6.4 C above; or, in absolute terms,
@@ -7,7 +7,7 @@
   or 4 C or less (severe: 2 C or less).
 - Air quality: the CPCB National AQI sub-index for PM2.5 and PM10 from 24-hour averages (an estimate from model data,
   not a CPCB station reading).
-- Rivers: GloFAS discharge compared with the same season in the last ten years."""
+- Rivers: GEOGLOWS discharge compared with the same season in the last ten years."""
 
 from __future__ import annotations
 
@@ -175,7 +175,7 @@ def aqi(data: dict) -> dict:
     return {"days": days, "now": now}
 
 
-# ------------------------------------------------------------------ rivers (GloFAS)
+# ------------------------------------------------------------------ rivers (GEOGLOWS)
 def river_outlook(data: dict, today: date | None = None) -> dict:
     """Peak forecast discharge vs the same season over the past 10 years: 'normal', 'high' (above the 90th percentile),
     'very_high' (above the 98th) or 'extreme' (above the highest in 10 years). 'none' when no river is modelled here."""

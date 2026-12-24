@@ -16,3 +16,8 @@ First release of AapdaRadar, the live public app that replaces the geo-ai-disast
 - Kids and schools corner, today's digest, situation report (PDF, CSV, GeoJSON), shareable alert cards, low-data mode.
 - English, Hindi and Urdu; read aloud; large text; Ibtidaa Tech look.
 - Free AI explanations with built-in fallbacks; MCP server with 12 tools; daily snapshot GitHub Action.
+
+### Licence update, December 2026
+
+- Forecast (MET Norway), normals (NASA POWER), air (NASA GEOS-CF), rivers (GEOGLOWS) and places (GeoNames) replace Open-Meteo's free API, which is for non-commercial use only.
+- PDF cards use PDFium (Apache/BSD) instead of PyMuPDF (AGPL).

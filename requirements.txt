@@ -10,5 +10,5 @@ folium>=0.17
 streamlit-folium>=0.22
 fpdf2>=2.8
 uharfbuzz>=0.40
-pymupdf>=1.24
+pypdfium2>=4.30
 firebase-admin>=6.5
