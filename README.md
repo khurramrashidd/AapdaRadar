@@ -77,7 +77,7 @@ Every page has large-text options, read-aloud, Urdu right-to-left layout, and wo
 | **SDG 11: Sustainable Cities and Communities** (target 11.5, fewer deaths and losses from disasters; 11.b, disaster risk plans) | Village-level risk for every place in India, seismic zones, family plans, school drills and live alerts so people act early. |
 | **SDG 13: Climate Action** (target 13.1, resilience to climate hazards; 13.3, awareness) | Heatwave, cold wave, heavy rain, river flood and cyclone outlooks, explained in three languages, with what to do. |
 | **SDG 3: Good Health and Well-being** (target 3.9, illness from air pollution; 3.d, early warning) | CPCB air-quality levels, heat-stress advice, first aid in guides, and Tele-MANAS 14416 for anyone in distress. |
-| Also helps | SDG 4 (kids and schools), SDG 17 (open data, open source, an MCP server others can build on). |
+| Also helps | SDG 4 (kids and schools), SDG 17 (open data, an MCP server for AI apps). |
 
 ## Data sources
 
@@ -262,3 +262,8 @@ NCS (Ministry of Earth Sciences). Alerts: GDACS, NASA EONET, NDMA SACHET. Weathe
 NASA POWER. Air: NASA GEOS-CF. Rivers: GEOGLOWS ECMWF Streamflow Service (CC BY 4.0). Places: GeoNames (CC BY 4.0). Maps: DataMeet, OpenStreetMap contributors. Fonts: Noto (SIL Open Font License).
 
 © 2026 Ibtidaa Tech · [ibtidaatech.com](https://ibtidaatech.com) · ibtidaatech@gmail.com
+
+## Licence
+
+© 2026 Ibtidaa Tech. All rights reserved. The code is here to read. To use, copy or change it, ask ibtidaatech@gmail.com
+first. Parts made by others keep their own licences. See [LICENSE](LICENSE).
